@@ -15,4 +15,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - Classy, condensed British English. No hyphens or dashes in copy. One "and" per sentence at most.
 - Isle Blue accent #9fc7e3, hover blue #2f5d7c, black buttons, pill shapes, uppercase tracked labels.
 - Every change checked on phone as well as desktop before publishing.
-- 14 Dec 2026: Trading entity is CSL Retail Enterprises Limited (registered in Scotland, SC839146). Named in the footer small print, Terms of Service (operator and "we"), Privacy Policy (opening and contact) and Contact information policy. Refund policy names no entity, so left as is.
+- 14 Dec 2026: Trading entity is CSL Retail Enterprises Limited (registered in the United Kingdom, SC839146). Named in the footer small print, Terms of Service (operator and "we"), Privacy Policy (opening and contact) and Contact information policy. Refund policy names no entity, so left as is.
