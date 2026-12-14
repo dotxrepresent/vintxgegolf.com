@@ -1,0 +1,65 @@
+{%- comment -%} VX brand story, moments gallery and Instagram strip. Custom liquid section, homepage, under the Isle Blue spotlight. Images are served from the vintxgegolf.com repo via jsDelivr. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@c84a6cc/' -%}
+<section class="vxb">
+<div class="vxb__story">
+<div class="vxb__img"><img src="{{ cdn }}hero-opt.jpeg" alt="Vintxge Golf co-founder outside a tailor's window with a VX golf bag" loading="lazy" width="1200" height="1800"></div>
+<div class="vxb__copy">
+<p class="vxb__eyebrow">Our Story</p>
+<h2 class="vxb__h2">Golf's traditions, worn differently.</h2>
+<p>Golf is entering a new era, drawing in a broader, more considered audience. Vintxge Golf was established to meet that shift.</p>
+<p>The x in Vintxge is our own twist on tradition. It stands for everything the game is becoming, without losing sight of where it came from.</p>
+<p class="vxb__meta">Founded 2022 · United Kingdom<br>Matthew Lynas &amp; Craig Leith, co-founders</p>
+<a class="vxb__link" href="/pages/behind-the-brand">Behind the brand</a>
+</div>
+</div>
+</section>
+<section class="vxm">
+<div class="vxm__head"><p class="vxb__eyebrow">On the course and beyond</p><h2 class="vxb__h2">Where you'll find VX</h2></div>
+<div class="vxm__row">
+<figure class="vxm__card"><img src="{{ cdn }}gary-ward-tour.png" alt="Gary Ward driving off the first tee on the Farmfoods Tartan Pro Tour" loading="lazy"><figcaption><strong>On tour</strong><span>Kit and brand support for Gary Ward through his first Farmfoods Tartan Pro Tour season.</span></figcaption></figure>
+<figure class="vxm__card"><img src="{{ cdn }}deeside-proshop.jpeg" alt="VX apparel stocked in a members' club pro shop" loading="lazy"><figcaption><strong>In the pro shop</strong><span>Stocked on the shop floor of a leading UK members' club.</span></figcaption></figure>
+<figure class="vxm__card"><video src="{{ cdn }}popup-market.mp4" poster="{{ cdn }}popup-poster.jpg" muted loop playsinline autoplay preload="none"></video><figcaption><strong>Pop up market</strong><span>Meeting golfers in person, one rail at a time.</span></figcaption></figure>
+<figure class="vxm__card"><video src="{{ cdn }}vanity-friday.mp4" poster="{{ cdn }}vanity-poster.jpg" muted loop playsinline autoplay preload="none"></video><figcaption><strong>Vanity Friday</strong><span>The VX crowd, off the course.</span></figcaption></figure>
+</div>
+</section>
+<section class="vxi">
+<div class="vxi__head"><div><p class="vxb__eyebrow">Follow the journey</p><h2 class="vxb__h2">@vintxgegolf</h2></div><a class="vxb__link" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener">Follow on Instagram</a></div>
+<a class="vxi__grid" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener" aria-label="Vintxge Golf on Instagram">
+<img src="{{ cdn }}qz-blue-opt.jpeg" alt="Striped VX quarter zip" loading="lazy">
+<img src="{{ cdn }}brand-model-opt.jpeg" alt="Golfer in a navy VX quarter zip" loading="lazy">
+<img src="{{ cdn }}matthew-opt.jpeg" alt="Co-founder on the course in a VX hoodie" loading="lazy">
+<img src="{{ cdn }}sticks-rock-opt.jpeg" alt="VX engraved alignment sticks" loading="lazy">
+</a>
+</section>
+<style>
+.vxb,.vxm,.vxi{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) max(20px,4vw) 0}
+.vxb__story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.vxb__img{overflow:hidden;border-radius:4px}
+.vxb__img img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.vxb__eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.vxb__h2{font-size:clamp(32px,4.2vw,56px);line-height:1.02;margin:0 0 22px;font-weight:400;text-wrap:balance}
+.vxb__copy p{font-size:clamp(15px,1.2vw,17px);line-height:1.7;max-width:46ch;opacity:.85;margin:0 0 16px}
+.vxb__copy .vxb__meta{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;line-height:1.9;margin:24px 0}
+.vxb__link{display:inline-block;color:inherit;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.vxb__link:hover{color:#2f5d7c}
+.vxm__head{margin-bottom:28px}
+.vxm__row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vxm__card{margin:0}
+.vxm__card img,.vxm__card video{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;background:#e9eef2}
+.vxm__card figcaption{display:flex;flex-direction:column;gap:6px;padding:14px 2px 0}
+.vxm__card strong{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.vxm__card span{font-size:14px;line-height:1.5;opacity:.7}
+.vxi{padding-bottom:clamp(56px,8vw,104px)}
+.vxi__head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.vxi__head .vxb__h2{margin:0}
+.vxi__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.vxi__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:opacity .3s}
+.vxi__grid:hover img{opacity:.85}
+@media (max-width:749px){
+.vxb__story{grid-template-columns:1fr}
+.vxm__row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1*max(20px,4vw));padding:0 max(20px,4vw) 6px;scrollbar-width:none}
+.vxm__row::-webkit-scrollbar{display:none}
+.vxm__card{flex:0 0 76%;scroll-snap-align:start}
+.vxi__grid{grid-template-columns:1fr 1fr}
+}
+</style>

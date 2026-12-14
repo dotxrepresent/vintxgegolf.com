@@ -1,0 +1,42 @@
+{%- comment -%} VX customer reviews. Custom liquid section, homepage under the spotlight and product page under product information. Quotes are real customer reviews confirmed by Matthew, Dec 2026, kept word for word. Built by dot.x. {%- endcomment -%}
+<section class="vxr">
+<div class="vxr__head">
+<div>
+<p class="vxr__eyebrow">Reviews</p>
+<h2 class="vxr__h2">Trusted by golfers</h2>
+<p class="vxr__score"><span class="vxr__stars" aria-hidden="true">★★★★★</span> 5.0 from 6 reviews</p>
+</div>
+<div class="vxr__nav"><button type="button" class="vxr__btn" data-dir="-1" aria-label="Previous reviews">←</button><button type="button" class="vxr__btn" data-dir="1" aria-label="Next reviews">→</button></div>
+</div>
+<div class="vxr__row">
+<figure class="vxr__card"><span class="vxr__stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Absolutely love it!</h3><blockquote>“Absolutely perfect for the course. The four-way stretch means I can swing freely without any restriction. Lightweight but still warm enough for early morning rounds. The fabric is seriously impressive, smooth to the touch but doesn’t trap heat. Feels like it was made specifically for golfers.”</blockquote><figcaption><span class="vxr__name">Daniel T.</span><span class="vxr__ver">✓ Verified buyer</span><a href="/products/performance-hoodie">Performance Hoodie</a></figcaption></figure>
+<figure class="vxr__card"><span class="vxr__stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Minimalist Style, Maximum Comfort</h3><blockquote>“You can feel the quality as soon as you put it on. The matte finish gives it such a clean, modern look. I wear it to work and then straight to the driving range. It layers well without bunching and fits like it was tailored. Premium through and through.”</blockquote><figcaption><span class="vxr__name">James T.</span><span class="vxr__ver">✓ Verified buyer</span><a href="/products/performance-hoodie">Performance Hoodie</a></figcaption></figure>
+<figure class="vxr__card"><span class="vxr__stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Highly recommend</h3><blockquote>“This isn’t your average hoodie. The way it’s cut, tailored but still relaxed, makes it stand out. The custom fabric has this soft, almost athletic texture, but with a high-end finish. Zero movement issues during a full round of golf, and still sharp enough to wear out after.”</blockquote><figcaption><span class="vxr__name">Zac T.</span><a href="/products/performance-hoodie">Performance Hoodie</a></figcaption></figure>
+<figure class="vxr__card"><span class="vxr__stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Great value for money</h3><blockquote>“Perfect fit and excellent quality. I've been using it daily and it still looks brand new. Worth every penny!”</blockquote><figcaption><span class="vxr__name">Tom K.</span><a href="/products/performance-hoodie">Performance Hoodie</a></figcaption></figure>
+<figure class="vxr__card"><span class="vxr__stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Fantastic product</h3><blockquote>“This is exactly what I was looking for. The attention to detail is impressive and customer service was excellent.”</blockquote><figcaption><span class="vxr__name">Michael B.</span><span class="vxr__ver">✓ Verified buyer</span><a href="/products/performance-hoodie">Performance Hoodie</a></figcaption></figure>
+<figure class="vxr__card"><span class="vxr__stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Good purchase</h3><blockquote>“Overall very pleased with this product. Does exactly what it promises and the build quality is solid.”</blockquote><figcaption><span class="vxr__name">David L.</span><span class="vxr__ver">✓ Verified buyer</span><a href="/products/performance-hoodie">Performance Hoodie</a></figcaption></figure>
+</div>
+</section>
+<style>
+.vxr{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) 0 clamp(40px,6vw,80px)}
+.vxr__head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 max(20px,4vw);margin-bottom:28px}
+.vxr__eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.vxr__h2{font-size:clamp(32px,4.2vw,56px);line-height:1.02;margin:0 0 14px;font-weight:400}
+.vxr__score{display:flex;align-items:center;gap:12px;margin:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.vxr__stars{color:#2f5d7c;letter-spacing:.12em;font-size:15px}
+.vxr__nav{display:flex;gap:8px}
+.vxr__btn{width:44px;height:44px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;font-size:16px;cursor:pointer;transition:background .2s,color .2s}
+.vxr__btn:hover{background:#111;color:#fff}
+.vxr__row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,4vw) 8px;scroll-padding:0 max(20px,4vw);scrollbar-width:none}
+.vxr__row::-webkit-scrollbar{display:none}
+.vxr__card{flex:0 0 min(400px,82%);scroll-snap-align:start;margin:0;background:#f3f4f2;border-radius:14px;padding:28px 26px 24px;display:flex;flex-direction:column;gap:14px}
+.vxr__card h3{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;font-family:inherit}
+.vxr__card blockquote{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.45;flex:1}
+.vxr__card figcaption{display:flex;flex-direction:column;gap:6px;border-top:1px solid rgba(0,0,0,.1);padding-top:14px}
+.vxr__name{font-size:22px;font-style:italic}
+.vxr__ver{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#2f5d7c}
+.vxr__card a{font-size:13px;color:inherit;opacity:.65;text-underline-offset:4px}
+.vxr__h2,.vxr__card blockquote,.vxr__name{font-family:var(--font-heading--family,'EB Garamond',serif)}
+@media (max-width:749px){.vxr__nav{display:none}.vxr__head{display:block}}
+</style>
+<script>document.querySelectorAll('.vxr').forEach(function(s){var row=s.querySelector('.vxr__row');s.querySelectorAll('.vxr__btn').forEach(function(b){b.addEventListener('click',function(){var c=row.querySelector('.vxr__card');row.scrollBy({left:(c?c.offsetWidth+16:400)*+b.dataset.dir,behavior:'smooth'})})})});</script>
