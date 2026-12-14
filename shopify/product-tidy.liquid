@@ -1,0 +1,10 @@
+{%- comment -%} VX product tidy. Custom liquid block, product page, under the buy buttons. Hides colourways that are fully sold out and adds a fit link. Built by dot.x, Dec 2026. {%- endcomment -%}
+<style>
+{%- for opt in product.options_with_values -%}{%- if opt.name == 'Color' or opt.name == 'Colour' -%}{%- for val in opt.values -%}{%- assign live = false -%}{%- for v in product.variants -%}{%- if v.option1 == val and v.available -%}{%- assign live = true -%}{%- endif -%}{%- endfor -%}{%- unless live -%}
+.variant-option__button-label:has(input[value="{{ val | escape }}"]){display:none!important}
+{%- endunless -%}{%- endfor -%}{%- endif -%}{%- endfor -%}
+.vxp{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-size:13px;padding:14px 0 4px;border-top:1px solid rgba(0,0,0,.1);margin-top:8px}
+.vxp a{color:inherit;text-underline-offset:4px}
+.vxp span{opacity:.65}
+</style>
+<div class="vxp"><span>Limited run. Once it is gone, it is gone.</span><a href="/pages/check-your-size">Not sure on fit? Check your size</a></div>

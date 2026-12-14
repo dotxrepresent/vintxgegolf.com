@@ -1,0 +1,48 @@
+{%- comment -%} VX Isle Blue spotlight. Custom liquid section, homepage, under the hero. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- assign p = all_products['performance-hoodie'] -%}
+{%- assign pick = nil -%}
+{%- for v in p.variants -%}{%- if v.option1 == 'Isle Blue' and v.available and pick == nil -%}{%- assign pick = v -%}{%- endif -%}{%- endfor -%}
+{%- if pick == nil -%}{%- assign pick = p.selected_or_first_available_variant -%}{%- endif -%}
+<section class="vxs">
+<a class="vxs__media" href="{{ p.url }}?variant={{ pick.id }}"><img src="{{ pick.featured_image | default: p.featured_image | image_url: width: 1400 }}" alt="VX Performance Hoodie in Isle Blue" loading="lazy" width="1400" height="1750"></a>
+<div class="vxs__copy">
+<p class="vxs__eyebrow">Performance Collection</p>
+<h2 class="vxs__title">Isle Blue</h2>
+<p class="vxs__lede">Our lightweight technical layer, cut for the swing. Four way stretch, raglan sleeves, a soft matte finish.</p>
+<p class="vxs__price">{{ pick.price | money }}{%- if pick.compare_at_price > pick.price -%} <s>{{ pick.compare_at_price | money }}</s>{%- endif -%}</p>
+<p class="vxs__label">Sizes in stock</p>
+<ul class="vxs__sizes">{%- for v in p.variants -%}{%- if v.option1 == 'Isle Blue' -%}{%- if v.available -%}<li><a href="{{ p.url }}?variant={{ v.id }}">{{ v.option2 | replace: 'X-Large', 'XL' | replace: 'Large', 'L' | replace: 'Medium', 'M' | replace: 'Small', 'S' }}</a></li>{%- else -%}<li class="is-out"><span>{{ v.option2 | replace: 'X-Large', 'XL' | replace: 'Large', 'L' | replace: 'Medium', 'M' | replace: 'Small', 'S' }}</span></li>{%- endif -%}{%- endif -%}{%- endfor -%}</ul>
+<div class="vxs__ctas"><a class="vxs__btn" href="{{ p.url }}?variant={{ pick.id }}">Shop Isle Blue</a><a class="vxs__link" href="/pages/check-your-size">Check your size</a></div>
+</div>
+</section>
+<ul class="vxf">
+<li><strong>Four way stretch</strong><span>Moves with every swing</span></li>
+<li><strong>Raglan sleeves</strong><span>Free through the shoulder</span></li>
+<li><strong>Soft matte finish</strong><span>Smart on course or off it</span></li>
+<li><strong>Limited run</strong><span>Once it is gone, it is gone</span></li>
+</ul>
+<style>
+.vxs{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;max-width:1280px;margin:0 auto;padding:clamp(48px,8vw,112px) max(20px,4vw) clamp(32px,5vw,64px)}
+.vxs__media{display:block;overflow:hidden;border-radius:4px;background:#dfe9f1}
+.vxs__media img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.vxs__media:hover img{transform:scale(1.03)}
+.vxs__eyebrow,.vxs__label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.vxs__title{font-size:clamp(44px,6vw,84px);line-height:.95;margin:0 0 20px;font-weight:400}
+.vxs__lede{font-size:clamp(16px,1.3vw,18px);line-height:1.6;max-width:42ch;margin:0 0 24px;opacity:.85}
+.vxs__price{font-size:20px;margin:0 0 28px}
+.vxs__price s{opacity:.45;margin-left:8px;font-size:16px}
+.vxs__sizes{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 32px}
+.vxs__sizes a,.vxs__sizes span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:44px;padding:0 14px;border:1px solid currentColor;border-radius:999px;font-size:13px;letter-spacing:.06em;text-decoration:none;color:inherit;transition:background .2s,color .2s}
+.vxs__sizes a:hover{background:#9fc7e3;border-color:#9fc7e3;color:#0e1a24}
+.vxs__sizes .is-out span{opacity:.3;text-decoration:line-through}
+.vxs__ctas{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.vxs__btn{display:inline-block;padding:16px 34px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;transition:background .2s}
+.vxs__btn:hover{background:#2f5d7c}
+.vxs__link{color:inherit;font-size:14px;text-underline-offset:4px}
+.vxf{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:1280px;margin:0 auto clamp(48px,8vw,96px);padding:0 max(20px,4vw)}
+.vxf li{padding:22px 20px;border-top:1px solid rgba(0,0,0,.12);display:flex;flex-direction:column;gap:6px}
+.vxf li+li{border-left:1px solid rgba(0,0,0,.12)}
+.vxf strong{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.vxf span{font-size:14px;opacity:.65}
+@media (max-width:749px){.vxs{grid-template-columns:1fr;padding-top:40px}.vxs__title{font-size:52px}.vxf{grid-template-columns:1fr 1fr}.vxf li:nth-child(3){border-left:0}}
+</style>
