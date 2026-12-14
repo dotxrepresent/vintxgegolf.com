@@ -9,7 +9,7 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 | footer-legal.liquid | Footer group, Custom Liquid section after Policies and links |
 
 ## Log
-- Dec 2026: Isle Blue refresh built on draft theme "Isle Blue Refresh Dec 2026" (id 183012098427). Spotlight with live size stock, sold out colourways hidden on the product page, trading name small print for CSL Retail Enterprises Limited. Old 2024 drafts and "Copy of Performance Hoodie - 2025" removed to free theme slots.
+- Dec 2026: Isle Blue refresh built on draft theme "Isle Blue Refresh Dec 2026" (id 183012098427). Spotlight with live size stock, sold out colourways hidden on the product page, trading name small print for CSL Retail Enterprises Limited. "Copy of Performance Hoodie - 2025" and "Dawn V4" removed to free a theme slot.
 
 ## House style
 - Classy, condensed British English. No hyphens or dashes in copy. One "and" per sentence at most.
