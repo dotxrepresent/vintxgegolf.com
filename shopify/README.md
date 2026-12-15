@@ -57,3 +57,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 10:40: city reel (from Matthew, 8s, compressed to 720p 1.3MB, no audio) added as a fourth card "Around town" in Our Story, Where you'll find VX.
 - House rule: never use the word pennant; say team or club wear.
 - 15 Dec 10:55: Bespoke hero on desktop now a full portrait panel on the right (model and garment in view) with a soft fade into #121815; phone unchanged.
+- 15 Dec 13:15: Bespoke cover now the alignment sticks flat lay (Instagram, stamp cropped), full width on desktop; headline full stop removed. What we make: Players Prestwick Polo, Ladies Blackheath Hoodie, Navy Verdura Bucket Hat from Instagram (stamps cropped); Accessories kept on sticks-rock so the flat lay is not used twice. On tour card made generic (no names). Members Club benefit numbers removed. Events: V💋 photo added as a second swipe slide after the video.

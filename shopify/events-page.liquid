@@ -10,7 +10,7 @@
 <a class="vxv__btn" href="mailto:vintxgegolf@outlook.com?subject=Event%20enquiry">Enquire about an event</a>
 <p class="vxv__small">Or email vintxgegolf@outlook.com</p>
 </div>
-<figure class="vxv__media"><video src="{{ cdn }}vanity-friday.mp4" poster="{{ cdn }}vanity-poster.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>V💋 night at Babylon</figcaption></figure>
+<figure class="vxv__media"><div class="vxv__slides"><video src="{{ cdn }}vanity-friday.mp4" poster="{{ cdn }}vanity-poster.jpg" muted loop playsinline autoplay preload="none"></video><img src="/cdn/shop/files/462281956_17995068107695465_2837315451860498946_n.jpg?width=1296&height=1440&crop=right" alt="Guests in VX caps at the V💋 night" loading="lazy"></div><figcaption>V💋 night at Babylon</figcaption></figure>
 </div>
 <div class="vxv__grid">
 <article class="vxv__card"><strong>Brand nights</strong><p>Pub golf, launches and after parties, hosted with the VX crowd.</p></article>
@@ -28,7 +28,8 @@
 .vxv__btn:hover{background:#2f5d7c}
 .vxv__small{font-size:13px!important;opacity:.6!important;margin-top:14px!important}
 .vxv__media{margin:0}
-.vxv__media video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#111}
+.vxv__slides{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.vxv__slides::-webkit-scrollbar{display:none}
+.vxv__slides>*{flex:0 0 86%;scroll-snap-align:start;display:block;width:86%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#111}
 .vxv__media figcaption{font-family:Inter,sans-serif;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;opacity:.6;padding-top:12px}
 .vxv__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(40px,6vw,72px)}
 .vxv__card{border-top:1px solid rgba(0,0,0,.14);padding-top:20px}
