@@ -29,6 +29,7 @@
 .vxr__btn:hover{background:#111;color:#fff}
 .vxr__row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,4vw) 8px;scroll-padding:0 max(20px,4vw);scrollbar-width:none}
 .vxr__row::-webkit-scrollbar{display:none}
+.vxr__row{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 max(20px,4vw),#000 calc(100% - max(20px,4vw)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 max(20px,4vw),#000 calc(100% - max(20px,4vw)),transparent 100%)}
 .vxr__card{flex:0 0 min(400px,82%);scroll-snap-align:start;margin:0;background:#f3f4f2;border-radius:14px;padding:28px 26px 24px;display:flex;flex-direction:column;gap:14px}
 .vxr__card h3{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;font-family:inherit}
 .vxr__card blockquote{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.45;flex:1}
