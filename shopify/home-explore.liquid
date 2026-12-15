@@ -5,8 +5,8 @@
 <div class="vxe__grid">
 <a class="vxe__tile" href="/collections/all"><img src="{{ cdn }}hoodie-isle-blue-opt.jpeg" alt="Golfer in the VX Performance Hoodie" loading="lazy" width="1200" height="1800"><span class="vxe__cap"><strong>Shop</strong><em>The Performance Collection</em></span></a>
 <a class="vxe__tile" href="/pages/bespoke"><img src="/cdn/shop/files/756590114_18074980307695465_5329060205321727626_n.jpg?width=960&height=1350&crop=right" alt="VX alignment sticks in a golf bag beside a navy VX towel" loading="lazy" width="960" height="1350"><span class="vxe__cap"><strong>Bespoke Design</strong><em>Commission your own design</em></span></a>
-<a class="vxe__tile" href="/pages/vx-members-club"><img src="/cdn/shop/files/470192241_18003528161695465_3747066640744156726_n.jpg?width=1296&height=1440&crop=right" alt="Golfer in a navy VX gilet lining up a putt" loading="lazy" width="1296" height="1440"><span class="vxe__cap"><strong>Members Club</strong><em>Private access for insiders</em></span></a>
-<a class="vxe__tile" href="/pages/behind-the-brand"><img src="/cdn/shop/files/IMG_1681_2.jpg?width=1200" alt="Matthew Lynas and Craig Leith in VX camo polos beside a golf buggy" loading="lazy"><span class="vxe__cap"><strong>Our Story</strong><em>Behind the brand</em></span></a>
+<a class="vxe__tile vxe__tile--wide" href="/pages/vx-members-club" style="--vxe-bg:url('/cdn/shop/files/470192241_18003528161695465_3747066640744156726_n.jpg?width=600&height=667&crop=right')"><img src="/cdn/shop/files/470192241_18003528161695465_3747066640744156726_n.jpg?width=1296&height=1440&crop=right" alt="Golfer in a navy VX gilet lining up a putt" loading="lazy" width="1296" height="1440"><span class="vxe__cap"><strong>Members Club</strong><em>Private access for insiders</em></span></a>
+<a class="vxe__tile" href="/pages/behind-the-brand"><img src="https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@5ee9449/insta-navy-qz-opt.jpeg" alt="Golfer in a navy VX quarter zip and cap on the fairway" loading="lazy"><span class="vxe__cap"><strong>Our Story</strong><em>Behind the brand</em></span></a>
 </div>
 </section>
 <style>
@@ -19,6 +19,10 @@
 .vxe__tile img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .vxe__tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.6))}
 .vxe__tile:hover img{transform:scale(1.04)}
+/* Members photo sits a little further back: the frame is filled with a soft blur of the same shot */
+.vxe__tile--wide::before{content:"";position:absolute;inset:-30px;background:var(--vxe-bg) center/cover;filter:blur(22px) brightness(.85)}
+.vxe__tile--wide img{position:relative;transform:scale(.84);transform-origin:50% 100%}
+.vxe__tile--wide:hover img{transform:scale(.87)}
 .vxe__cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;display:flex;flex-direction:column;gap:4px}
 .vxe__cap strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
 .vxe__cap em{font-style:normal;font-size:14px;opacity:.85}
