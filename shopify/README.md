@@ -25,3 +25,12 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - Autoscroll (footer-legal.liquid script): reviews and "Where you'll find VX" rows glide slowly, pause on touch, hover or focus, resume after 2.5s, off for reduced motion.
 - Members Club (vx-club-2026): hero matches cover proportions, ticker adds Early access, size pills plus Add to bag on the page itself (posts to cart, returns to /cart) so members no longer bounce to a separate product page. Full product details kept as a small link.
 - Not live until the draft is published and vx-club-2026 is assigned to the vx-members-club page.
+
+## 15 Dec 2026 (late), draft "Copy of Copy of Copy of Isle Blue Refresh Dec 2026" (183013343611)
+- Reviews: all six marked verified, score line now "Five star rated", soft edge fade on the scrolling row.
+- Global (footer-legal.liquid): company line moved to a Legal information page; announcement bar black with white small caps, one line on phones; header sits cleanly over the cover; social icons ordered Instagram, TikTok, Facebook, LinkedIn.
+- Homepage: neutral cover copy (Shop the collection, Discover VX), new Explore tiles (home-explore.liquid), spotlight, reviews, Instagram strip (home-instagram.liquid). Story and "Where you'll find VX" moved to Behind the Brand. All homepage sections Full width so edges align at 1280.
+- New templates: page.vx-story-2026 (story-page.liquid) and page.vx-bespoke (bespoke.liquid, Shopify contact form).
+- Members: ticker now a translucent white band over the hero.
+- Hidden pages created: Bespoke, Legal information. Assign templates and make visible on publish.
+- House style: page width 1280, side gutter max(20px,4vw), section rhythm clamp(48px,7vw,88px), eyebrow 11px .22em caps, h2 clamp(30px,3.6vw,48px).
