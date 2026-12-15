@@ -67,4 +67,3 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 21:15: Organization structured data added to the global footer section (brand, legal name CSL Retail Enterprises Limited, SC839146, founders, socials) so Google ties Vintxge Golf to CSL, not the dissolved Ltd.
 - 15 Dec 21:20: Homepage SEO (Online Store > Preferences): title 'Vintxge Golf | UK Golf Apparel'; description 'Vintxge Golf is a UK golf apparel brand founded in 2022. Considered golf wear for the course and beyond, from polos to hoodies, plus bespoke team kit.'
 - 15 Dec 21:35: Homepage Explore: Bespoke tile now cropped (960x1350 crop=right) to lose the Instagram stamp; Members Club tile swapped to the Hawthorne gilet putting shot (470192241, stamp cropped).
-- 15 Dec 21:40: Homepage Explore: Members Club and Our Story tile photos swapped (Members: founders by the buggy; Our Story: gilet putting shot).
