@@ -34,3 +34,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - Members: ticker now a translucent white band over the hero.
 - Hidden pages created: Bespoke, Legal information. Assign templates and make visible on publish.
 - House style: page width 1280, side gutter max(20px,4vw), section rhythm clamp(48px,7vw,88px), eyebrow 11px .22em caps, h2 clamp(30px,3.6vw,48px).
+- Published 15 Dec 01:35. Behind The Brand on vx-story-2026, Bespoke on vx-bespoke, Legal information visible. Main menu: Shop (/collections/all), Bespoke, Members Club (/pages/vx-members-club), Our Story, Contact. Footer menu adds Legal Information and Bespoke. Refund policy rewritten (refund-policy.html), Terms section 5 points to it. Instagram tiles 1 and 4 now gary-ward-tour and deeside-proshop.
