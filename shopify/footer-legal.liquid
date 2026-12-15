@@ -2,22 +2,20 @@
 <span class="vxglobal" hidden></span>
 <style>
 .shopify-section:has(.vxglobal){display:none}
-[id*=announcement] .section-background{background:#0f1215!important}
-[id*=announcement] .announcement-bar{color:#fff!important;min-height:38px}
-[id*=announcement] .announcement-bar__slide,[id*=announcement] .announcement-bar__slide *{color:#fff!important;font-size:11px!important;letter-spacing:.2em!important;text-transform:uppercase!important;font-weight:400!important}
-[id*=announcement] svg{color:#fff}
+[id*=announcement] .section-background{background:#eaf1f6!important;border-bottom:1px solid rgba(47,93,124,.14)}
+[id*=announcement] .announcement-bar{min-height:38px}
+[id*=announcement] .announcement-bar__slide,[id*=announcement] .announcement-bar__slide *{color:#1d2f3c!important;font-family:Inter,sans-serif!important;font-size:11px!important;letter-spacing:.2em!important;text-transform:uppercase!important;font-weight:500!important}
+[id*=announcement] svg{color:#1d2f3c}
 @media (max-width:749px){[id*=announcement] .announcement-bar__slide,[id*=announcement] .announcement-bar__slide *{font-size:10px!important;letter-spacing:.12em!important;white-space:nowrap}}
-.shopify-section:has(.vxh){margin-top:-41px!important}
-body:has(.vxh) [id*=announcement]{position:relative;z-index:6}
-body:has(.vxh) [id*=announcement] .section-background{background:rgba(8,10,12,.28)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.14)}
+.shopify-section:has(.vxh){margin-top:0!important}
 .shopify-section:has(.vxh)>.section,.shopify-section:has(.vxh) .section{padding-top:0!important;padding-bottom:0!important}
-.social-icons__wrapper{gap:18px}
-.social-icons__icon-wrapper{order:9}
-.social-icons__icon-wrapper:has(a[href*=instagram]){order:1}
-.social-icons__icon-wrapper:has(a[href*=tiktok]){order:2}
-.social-icons__icon-wrapper:has(a[href*=facebook]){order:3}
-.social-icons__icon-wrapper:has(a[href*=linkedin]){order:4}
-.social-icons__icon-wrapper:not(:has(a[href*=instagram],a[href*=tiktok],a[href*=facebook],a[href*=linkedin])){display:none}
+/* VX type system: two families only, EB Garamond for display, Inter for text */
+.vxe__eyebrow,.vxs__eyebrow,.vxs__label,.vxr__eyebrow,.vxi__eyebrow,.vxb__eyebrow,.vxd__eyebrow,.vxv__eyebrow,.vxj__meta,.vxb__duo figcaption{font-family:Inter,sans-serif!important;font-size:11px!important;font-weight:500!important;letter-spacing:.22em!important;text-transform:uppercase!important;opacity:.6}
+.vxe__h2,.vxi__h2,.vxr__h2,.vxb__h2,.vxd__h2,.vxv__h2{font-family:var(--font-heading--family,'EB Garamond',serif)!important;font-size:clamp(30px,3.6vw,48px)!important;line-height:1.06!important;font-weight:400!important;text-wrap:balance}
+.vxh__link,.vxi__link,.vxb__link,.vxn em,.vxj__copy em,.vxd__note a,.vxv__link{font-family:Inter,sans-serif!important;font-size:12px!important;font-weight:500!important;letter-spacing:.16em!important;text-transform:uppercase!important}
+.vxh__btn,.vxs__btn,.vxd__btn,.vxv__btn{font-family:Inter,sans-serif!important;font-size:13px!important;font-weight:500!important;letter-spacing:.12em!important;text-transform:uppercase!important}
+.vxe__cap strong,.vxm__card strong,.vxd__grid figcaption,.vxv__card strong{font-family:Inter,sans-serif!important;font-size:12px!important;font-weight:500!important;letter-spacing:.16em!important;text-transform:uppercase!important}
+.vxb__copy p,.vxt__copy p,.vxd__cols p,.vxd__muted,.vxv__copy p,.vxs__lede{font-family:Inter,sans-serif!important;font-size:clamp(15px,1.2vw,17px)!important;line-height:1.7!important}
 [id*=__media_with_content] .group-block__media-wrapper{display:none!important}
 [id*=__media_with_content] .media-with-content{display:block!important}
 [id*=__media_with_content] .group-block-content{max-width:1280px;margin:0 auto;padding:64px max(20px,4vw) 8px!important;gap:20px!important}
