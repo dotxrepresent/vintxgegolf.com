@@ -21,7 +21,7 @@
 <p class="vxc__lede">For VX ambassadors, professional golfers and golf club representatives.</p>
 </div>
 </section>
-<div class="vxc__ticker" aria-hidden="true"><div class="vxc__track">{%- for i in (1..2) -%}<span>Members rates</span><span>VX Club members only</span><span>Private allocation</span><span>Members rates</span><span>VX Club members only</span><span>Private allocation</span>{%- endfor -%}</div></div>
+<div class="vxc__ticker" aria-hidden="true"><div class="vxc__track">{%- for i in (1..2) -%}<span>Members rates</span><span>VX Club members only</span><span>Private allocation</span><span>Early access</span><span>Members rates</span><span>VX Club members only</span><span>Private allocation</span><span>Early access</span>{%- endfor -%}</div></div>
 <section class="vxc__wrap vxc__intro">
 <p class="vxc__eyebrow">Welcome inside</p>
 <h2 class="vxc__h2">A private circle for those inside the game.</h2>
@@ -34,15 +34,19 @@
 </section>
 {%- if club -%}
 <section class="vxc__wrap vxc__product">
-<a class="vxc__pimg" href="{{ club.url }}"><img src="{{ pub.featured_image | default: club.featured_image | image_url: width: 1400 }}" alt="VX Performance Hoodie in Isle Blue" loading="lazy" width="1400" height="1750"></a>
+<div class="vxc__pimg"><img src="{{ pub.featured_image | default: club.featured_image | image_url: width: 1400 }}" alt="VX Performance Hoodie in Isle Blue" loading="lazy" width="1400" height="1750"></div>
 <div class="vxc__pcopy">
 <p class="vxc__eyebrow">Club collection</p>
 <h2 class="vxc__h2">VX Performance Hoodie</h2>
 <p class="vxc__muted">Isle Blue. Four way stretch, raglan sleeves, a soft matte finish.</p>
 <p class="vxc__price"><strong>{{ pick.price | money_without_trailing_zeros }}</strong> <span>Members price</span>{%- if pub -%} <s>{{ pub.price | money }}</s>{%- endif -%}</p>
-<p class="vxc__label">Sizes in stock</p>
-<ul class="vxc__sizes">{%- for v in club.variants -%}{%- assign s = v.option2 | default: v.title | replace: 'Isle Blue / ', '' | replace: 'X-Large', 'XL' | replace: 'Large', 'L' | replace: 'Medium', 'M' | replace: 'Small', 'S' -%}{%- if v.available -%}<li><a href="{{ club.url }}?variant={{ v.id }}">{{ s }}</a></li>{%- else -%}<li class="is-out"><span>{{ s }}</span></li>{%- endif -%}{%- endfor -%}</ul>
-<a class="vxc__btn" href="{{ club.url }}?variant={{ pick.id }}">Shop members price</a>
+<form class="vxc__buy" action="{{ routes.cart_add_url }}" method="post">
+<input type="hidden" name="return_to" value="/cart">
+<p class="vxc__label">Choose your size</p>
+<div class="vxc__sizes">{%- for v in club.variants -%}{%- assign s = v.option2 | default: v.title | replace: 'Isle Blue / ', '' | replace: 'X-Large', 'XL' | replace: 'Large', 'L' | replace: 'Medium', 'M' | replace: 'Small', 'S' -%}<label{% unless v.available %} class="is-out"{% endunless %}><input type="radio" name="id" value="{{ v.id }}"{% unless v.available %} disabled{% endunless %}{% if v.id == pick.id and v.available %} checked{% endif %}><span>{{ s }}</span></label>{%- endfor -%}</div>
+<button class="vxc__btn" type="submit"{% unless club.available %} disabled{% endunless %}>{% if club.available %}Add to bag{% else %}Sold out{% endif %}</button>
+<p class="vxc__note">Members price applied at checkout. <a href="{{ club.url }}">Full product details</a></p>
+</form>
 </div>
 </section>
 {%- endif -%}
@@ -66,12 +70,12 @@
 .vxc__h1{font-size:clamp(48px,7vw,104px);line-height:.95;margin:0 0 18px;font-weight:400;color:#fff}
 .vxc__h2{font-size:clamp(30px,3.8vw,52px);line-height:1.04;margin:0 0 18px;font-weight:400;text-wrap:balance}
 .vxc__muted{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.8;max-width:52ch;margin:0 0 16px}
-.vxc__hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;background-size:cover;background-position:center}
+.vxc__hero{position:relative;aspect-ratio:16/9;max-height:80vh;width:100%;display:flex;align-items:flex-end;background-size:cover;background-position:center}
 .vxc__hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.72))}
 .vxc__heroin{position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 max(20px,4vw) clamp(40px,6vw,80px);color:#fff}
 .vxc__heroin .vxc__eyebrow{color:#fff;opacity:.75}
 .vxc__lede{color:#fff;opacity:.85;font-size:clamp(15px,1.3vw,18px);max-width:40ch;margin:0}
-.vxc__ticker{overflow:hidden;background:#111;color:#fff;padding:14px 0}
+.vxc__ticker{overflow:hidden;background:#111;color:#fff;padding:12px 0}
 .vxc__track{display:flex;width:max-content;animation:vxcMarq 38s linear infinite}
 .vxc__track span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:0 28px;position:relative}
 .vxc__track span:after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--blue);transform:translateY(-50%)}
@@ -89,10 +93,16 @@
 .vxc__price strong{font-size:26px;font-weight:500}
 .vxc__price span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
 .vxc__price s{opacity:.45}
-.vxc__sizes{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 30px}
-.vxc__sizes a,.vxc__sizes span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:44px;padding:0 14px;border:1px solid currentColor;border-radius:999px;font-size:13px;text-decoration:none;color:inherit}
-.vxc__sizes a:hover{background:var(--blue);border-color:var(--blue);color:#0e1a24}
-.vxc__sizes .is-out span{opacity:.3;text-decoration:line-through}
+.vxc__sizes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.vxc__sizes label{cursor:pointer}
+.vxc__sizes input{position:absolute;opacity:0;pointer-events:none}
+.vxc__sizes span{display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:44px;padding:0 14px;border:1px solid rgba(0,0,0,.25);border-radius:999px;font-size:13px;letter-spacing:.06em;transition:background .2s,border-color .2s}
+.vxc__sizes label:hover span{border-color:#111}
+.vxc__sizes input:checked+span{background:#111;border-color:#111;color:#fff}
+.vxc__sizes input:focus-visible+span{outline:2px solid var(--deep);outline-offset:2px}
+.vxc__sizes .is-out{cursor:default}.vxc__sizes .is-out span{opacity:.3;text-decoration:line-through}
+.vxc__btn[disabled]{opacity:.4;cursor:default}
+.vxc__note{font-size:13px;opacity:.65;margin:16px 0 0}.vxc__note a{color:inherit;text-underline-offset:4px}
 .vxc__btn{display:inline-block;padding:16px 34px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer}
 .vxc__btn:hover{background:var(--deep)}
 .vxc__link{color:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-underline-offset:5px}
@@ -110,7 +120,7 @@
 .vxc__form button{height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--blue);color:#0e1a24;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 .vxc__err{color:#f3b1a6;font-size:13px;margin:0 0 14px}
 .vxc__gatebox .vxc__link{color:#fff;opacity:.75}
-@media (max-width:749px){.vxc__perks,.vxc__product,.vxc__story{grid-template-columns:1fr}.vxc__hero{min-height:70vh}}
+@media (max-width:749px){.vxc__perks,.vxc__product,.vxc__story{grid-template-columns:1fr}.vxc__hero{aspect-ratio:4/5;max-height:none}}
 @media (prefers-reduced-motion:reduce){.vxc__track{animation:none}}
 </style>
 <script>(function(){var g=document.getElementById('vxcGate'),f=document.getElementById('vxcForm'),i=document.getElementById('vxcCode'),e=document.getElementById('vxcErr'),ok=false;try{ok=sessionStorage.getItem('vxClub')==='1'}catch(x){}if(Shopify&&Shopify.designMode)ok=true;if(!ok){g.hidden=false;document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},50)}f.addEventListener('submit',function(ev){ev.preventDefault();if(i.value.trim()==='9898'){try{sessionStorage.setItem('vxClub','1')}catch(x){}g.hidden=true;document.documentElement.style.overflow=''}else{e.hidden=false}})})();</script>

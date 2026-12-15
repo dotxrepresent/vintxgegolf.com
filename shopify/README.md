@@ -18,3 +18,10 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 14 Dec 2026: Trading entity is CSL Retail Enterprises Limited (registered in the United Kingdom, SC839146). Named in the footer small print, Terms of Service (operator and "we"), Privacy Policy (opening and contact) and Contact information policy. Refund policy names no entity, so left as is.
 - 14 Dec 2026: Published "Copy of Isle Blue Refresh Dec 2026" (id 183012229499). Added home-brand-story.liquid (story, where you'll find VX, Instagram strip) and reviews.liquid (six real customer reviews confirmed by Matthew, on the homepage under the spotlight and on the hoodie page). Old hidden review blocks stay hidden. Footer tidy CSS moved into footer-legal.liquid. Newsletter heading now "Join the VX list for new releases, offers and invites." Sold out colours remain visible on the product page.
 - 15 Dec 2026: Members club stock aligned to the public hoodie (M 10, L 15, XL 8, XXL 2). New page template vx-club-2026 holds members-club.liquid (code gate 9898, hero, ticker, perks, club hoodie at £45, behind the brand, contact). Not assigned to any page yet; preview at /pages/vx-members-club?view=vx-club-2026. Matthew does not want customer accounts; members keep the code and the separate £45 product.
+
+## 15 Dec 2026, draft "Copy of Copy of Isle Blue Refresh Dec 2026" (183013310843)
+- Homepage cover: home-cover.liquid replaces the theme hero, using the shop window shot from the original VX site. 16:9 desktop, 4:5 phone, max 80vh.
+- Brand story image now craig-opt so the cover shot is not used twice.
+- Autoscroll (footer-legal.liquid script): reviews and "Where you'll find VX" rows glide slowly, pause on touch, hover or focus, resume after 2.5s, off for reduced motion.
+- Members Club (vx-club-2026): hero matches cover proportions, ticker adds Early access, size pills plus Add to bag on the page itself (posts to cart, returns to /cart) so members no longer bounce to a separate product page. Full product details kept as a small link.
+- Not live until the draft is published and vx-club-2026 is assigned to the vx-members-club page.
