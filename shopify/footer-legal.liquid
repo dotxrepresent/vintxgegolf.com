@@ -1,6 +1,20 @@
-{%- comment -%} VX legal small print and footer tidy. Footer group, last section. Dec 2026. {%- endcomment -%}
-<p class="vxlegal">Vintxge Golf is a trading name of CSL Retail Enterprises Limited, registered in the United Kingdom, company number SC839146.</p>
-<style>[id*=custom_liquid]:has(.vxlegal),[id*=custom_liquid]:has(.vxlegal) *{background:#000!important}.vxlegal{margin:0;padding:2px 40px 28px;text-align:left;font-size:12px;letter-spacing:.02em;color:rgba(255,255,255,.55)}@media (max-width:749px){.vxlegal{text-align:center;padding:2px 20px 28px}}
+{%- comment -%} VX global styles and scripts: announcement bar, header over the cover, footer tidy, social order, autoscroll. Footer group, last section. The company line now lives on the Legal page. Dec 2026. {%- endcomment -%}
+<span class="vxglobal" hidden></span>
+<style>
+.shopify-section:has(.vxglobal){display:none}
+[id*=announcement] .section-background{background:#0f1215!important}
+[id*=announcement] .announcement-bar{color:#fff!important;min-height:38px}
+[id*=announcement] .announcement-bar__slide,[id*=announcement] .announcement-bar__slide *{color:#fff!important;font-size:11px!important;letter-spacing:.2em!important;text-transform:uppercase!important;font-weight:400!important}
+[id*=announcement] svg{color:#fff}
+.shopify-section:has(.vxh){margin-top:0!important}
+.shopify-section:has(.vxh)>.section,.shopify-section:has(.vxh) .section{padding-top:0!important;padding-bottom:0!important}
+.social-icons__wrapper{gap:18px}
+.social-icons__icon-wrapper{order:9}
+.social-icons__icon-wrapper:has(a[href*=instagram]){order:1}
+.social-icons__icon-wrapper:has(a[href*=tiktok]){order:2}
+.social-icons__icon-wrapper:has(a[href*=facebook]){order:3}
+.social-icons__icon-wrapper:has(a[href*=linkedin]){order:4}
+.social-icons__icon-wrapper:not(:has(a[href*=instagram],a[href*=tiktok],a[href*=facebook],a[href*=linkedin])){display:none}
 [id*=__media_with_content] .group-block__media-wrapper{display:none!important}
 [id*=__media_with_content] .media-with-content{display:block!important}
 [id*=__media_with_content] .group-block-content{max-width:1280px;margin:0 auto;padding:64px max(20px,4vw) 8px!important;gap:20px!important}

@@ -20,8 +20,8 @@
 <h1 class="vxc__h1">VX Members Club</h1>
 <p class="vxc__lede">For VX ambassadors, professional golfers and golf club representatives.</p>
 </div>
-</section>
 <div class="vxc__ticker" aria-hidden="true"><div class="vxc__track">{%- for i in (1..2) -%}<span>Members rates</span><span>VX Club members only</span><span>Private allocation</span><span>Early access</span><span>Members rates</span><span>VX Club members only</span><span>Private allocation</span><span>Early access</span>{%- endfor -%}</div></div>
+</section>
 <section class="vxc__wrap vxc__intro">
 <p class="vxc__eyebrow">Welcome inside</p>
 <h2 class="vxc__h2">A private circle for those inside the game.</h2>
@@ -70,15 +70,15 @@
 .vxc__h1{font-size:clamp(48px,7vw,104px);line-height:.95;margin:0 0 18px;font-weight:400;color:#fff}
 .vxc__h2{font-size:clamp(30px,3.8vw,52px);line-height:1.04;margin:0 0 18px;font-weight:400;text-wrap:balance}
 .vxc__muted{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.8;max-width:52ch;margin:0 0 16px}
-.vxc__hero{position:relative;aspect-ratio:16/9;max-height:80vh;width:100%;display:flex;align-items:flex-end;background-size:cover;background-position:center}
-.vxc__hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.72))}
-.vxc__heroin{position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 max(20px,4vw) clamp(40px,6vw,80px);color:#fff}
+.vxc__hero{position:relative;overflow:hidden;aspect-ratio:16/9;max-height:80vh;width:100%;display:flex;align-items:flex-end;background-size:cover;background-position:center}
+.vxc__hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4) 0,rgba(0,0,0,.1) 30%,rgba(0,0,0,.72))}
+.vxc__heroin{position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 max(20px,4vw) calc(clamp(40px,6vw,80px) + 44px);color:#fff;box-sizing:border-box}
 .vxc__heroin .vxc__eyebrow{color:#fff;opacity:.75}
 .vxc__lede{color:#fff;opacity:.85;font-size:clamp(15px,1.3vw,18px);max-width:40ch;margin:0}
-.vxc__ticker{overflow:hidden;background:#111;color:#fff;padding:12px 0}
+.vxc__ticker{position:absolute;left:0;right:0;bottom:0;overflow:hidden;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.22);color:#fff;padding:12px 0}
 .vxc__track{display:flex;width:max-content;animation:vxcMarq 38s linear infinite}
 .vxc__track span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:0 28px;position:relative}
-.vxc__track span:after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--blue);transform:translateY(-50%)}
+.vxc__track span:after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.8;transform:translateY(-50%)}
 @keyframes vxcMarq{to{transform:translateX(-50%)}}
 .vxc__intro{text-align:center}.vxc__intro .vxc__muted{margin:0 auto}
 .vxc__perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}

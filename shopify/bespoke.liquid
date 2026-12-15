@@ -1,0 +1,100 @@
+{%- comment -%} VX Bespoke page. Custom liquid section on the page.vx-bespoke template. Content carried over from the original VX site, enquiries go through the Shopify contact form to the store inbox. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@c84a6cc/' -%}
+<div class="vxd">
+<section class="vxd__hero" style="background-image:url('{{ cdn }}sticks-flatlay-opt.jpeg')">
+<div class="vxd__heroin">
+<p class="vxd__eyebrow">Bespoke design</p>
+<h1 class="vxd__h1">Crafted to your specification.</h1>
+<p class="vxd__lede">Pieces for clubs, societies, events and teams, produced to your brief from first sketch to delivery.</p>
+<a class="vxd__btn vxd__btn--light" href="#brief">Start a brief</a>
+</div>
+</section>
+<section class="vxd__wrap vxd__intro">
+<div><p class="vxd__eyebrow">The service</p><h2 class="vxd__h2">Your colours, your crest, our craft.</h2></div>
+<div class="vxd__cols">
+<p>Every bespoke piece begins with a conversation. Tell us the garment, colours, embroidery and quantity you have in mind, then we refine the design with you.</p>
+<p>Pricing and lead times are confirmed once we understand the brief. Bespoke pieces carry a premium over our standard range, reflecting the design work and smaller runs involved.</p>
+</div>
+</section>
+<section class="vxd__wrap">
+<p class="vxd__eyebrow">How it works</p>
+<ol class="vxd__steps">
+<li><span>i.</span><h3>Share your brief</h3><p>The garment, colours, branding and quantity you have in mind.</p></li>
+<li><span>ii.</span><h3>Refine the design</h3><p>We reply personally to shape the design, then confirm a quotation and timings.</p></li>
+<li><span>iii.</span><h3>Produced to order</h3><p>Your pieces are made to order, with your sign off at each stage.</p></li>
+<li><span>iv.</span><h3>Delivered</h3><p>Sent anywhere in the United Kingdom or shipped internationally.</p></li>
+</ol>
+</section>
+<section class="vxd__wrap">
+<p class="vxd__eyebrow">What we make</p>
+<div class="vxd__grid">
+<figure><img src="{{ cdn }}qz-IMG_3821-opt.jpeg" alt="Striped VX quarter zip" loading="lazy"><figcaption>Quarter zips</figcaption></figure>
+<figure><img src="{{ cdn }}hoodie-isle-blue-opt.jpeg" alt="VX Performance Hoodie" loading="lazy"><figcaption>Performance hoodies</figcaption></figure>
+<figure><img src="{{ cdn }}brand-model-opt.jpeg" alt="Golfer in a navy VX quarter zip" loading="lazy"><figcaption>Polos and layers</figcaption></figure>
+<figure><img src="{{ cdn }}sticks-rock-opt.jpeg" alt="Engraved VX alignment sticks" loading="lazy"><figcaption>Engraved alignment sticks</figcaption></figure>
+</div>
+</section>
+<section class="vxd__wrap vxd__form" id="brief">
+<div class="vxd__formhead">
+<p class="vxd__eyebrow">Your own design</p>
+<h2 class="vxd__h2">Start a bespoke piece.</h2>
+<p class="vxd__muted">Tell us what you have in mind. We reply personally within two working days. No payment is taken online.</p>
+</div>
+{%- form 'contact', id: 'vxdForm' -%}
+{%- if form.posted_successfully? -%}
+<p class="vxd__ok">Thank you. Your brief has reached us and we will be in touch personally.</p>
+{%- else -%}
+{%- if form.errors -%}<p class="vxd__err">Please check your name and email, then try again.</p>{%- endif -%}
+<input type="hidden" name="contact[Enquiry]" value="Bespoke brief">
+<div class="vxd__fields">
+<label>Name<input name="contact[name]" autocomplete="name" required></label>
+<label>Email<input type="email" name="contact[email]" autocomplete="email" required></label>
+<label>Phone (optional)<input type="tel" name="contact[phone]" autocomplete="tel"></label>
+<label>Club, team or organisation<input name="contact[Organisation]"></label>
+<label>Garment<select name="contact[Garment]"><option>Quarter zip</option><option>Performance hoodie</option><option>Polo</option><option>Headwear</option><option>Alignment sticks</option><option>Something else</option></select></label>
+<label>Quantity<input name="contact[Quantity]" inputmode="numeric"></label>
+<label>Colours<input name="contact[Colours]" placeholder="Base and accent colours"></label>
+<label>Needed by (optional)<input name="contact[Needed by]" placeholder="Month or event date"></label>
+<label class="vxd__full">Your brief<textarea name="contact[body]" rows="5" placeholder="Branding, embroidery, sizes and anything else we should know" required></textarea></label>
+</div>
+<button class="vxd__btn" type="submit">Send brief</button>
+{%- endif -%}
+{%- endform -%}
+</section>
+</div>
+<style>
+.vxd{--deep:#2f5d7c}
+.vxd__wrap{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0;box-sizing:border-box}
+.vxd__eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.vxd__h1{font-size:clamp(44px,6.5vw,96px);line-height:.98;margin:0 0 18px;font-weight:400;color:#fff;max-width:14ch;text-wrap:balance}
+.vxd__h2{font-size:clamp(30px,3.6vw,48px);line-height:1.04;margin:0 0 18px;font-weight:400;text-wrap:balance}
+.vxd__muted{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.8;max-width:52ch;margin:0}
+.vxd__hero{position:relative;aspect-ratio:16/9;max-height:80vh;width:100%;display:flex;align-items:flex-end;background-size:cover;background-position:center}
+.vxd__hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4) 0,rgba(0,0,0,.1) 30%,rgba(0,0,0,.7))}
+.vxd__heroin{position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 max(20px,4vw) clamp(36px,5vw,72px);color:#fff;box-sizing:border-box}
+.vxd__heroin .vxd__eyebrow{color:#fff;opacity:.8}
+.vxd__lede{color:#fff;opacity:.88;font-size:clamp(15px,1.3vw,18px);max-width:44ch;margin:0 0 26px}
+.vxd__btn{display:inline-block;padding:16px 34px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer;transition:background .2s}
+.vxd__btn:hover{background:var(--deep)}
+.vxd__btn--light{background:#fff;color:#111}.vxd__btn--light:hover{background:#9fc7e3;color:#111}
+.vxd__intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
+.vxd__cols p{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.85;margin:0 0 16px}
+.vxd__steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vxd__steps li{border-top:1px solid rgba(0,0,0,.14);padding-top:20px}
+.vxd__steps span{font-size:13px;letter-spacing:.14em;color:var(--deep);font-style:italic}
+.vxd__steps h3{font-size:clamp(22px,2vw,28px);font-weight:400;margin:10px 0 8px;font-family:var(--font-heading--family,'EB Garamond',serif)}
+.vxd__steps p{margin:0;font-size:15px;line-height:1.6;opacity:.8}
+.vxd__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.vxd__grid figure{margin:0}
+.vxd__grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.vxd__grid figcaption{font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding-top:12px}
+.vxd__form{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,72px);padding-bottom:clamp(56px,8vw,104px)}
+.vxd__fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}
+.vxd__fields label{display:flex;flex-direction:column;gap:8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+.vxd__fields .vxd__full{grid-column:1/-1}
+.vxd__fields input,.vxd__fields select,.vxd__fields textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;padding:14px 16px;border:1px solid rgba(0,0,0,.2);border-radius:10px;background:#fff;color:#111;width:100%;box-sizing:border-box}
+.vxd__fields input:focus,.vxd__fields select:focus,.vxd__fields textarea:focus{outline:2px solid var(--deep);outline-offset:1px;border-color:transparent}
+.vxd__ok{font-size:18px;line-height:1.6;padding:24px;border-radius:14px;background:#e6eef4;margin:0}
+.vxd__err{color:#a3402f;font-size:14px;margin:0 0 14px}
+@media (max-width:749px){.vxd__hero{aspect-ratio:4/5;max-height:none}.vxd__intro,.vxd__form{grid-template-columns:1fr}.vxd__steps,.vxd__grid{grid-template-columns:1fr 1fr}.vxd__fields{grid-template-columns:1fr}}
+</style>

@@ -1,0 +1,26 @@
+{%- comment -%} VX homepage explore tiles. Custom liquid section under the cover: one door into each part of the site. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@c84a6cc/' -%}
+<section class="vxe">
+<div class="vxe__head"><p class="vxe__eyebrow">Explore</p><h2 class="vxe__h2">The world of VX</h2></div>
+<div class="vxe__grid">
+<a class="vxe__tile" href="/collections/all"><img src="{{ cdn }}hoodie-isle-blue-opt.jpeg" alt="Golfer in the VX Performance Hoodie" loading="lazy" width="1200" height="1800"><span class="vxe__cap"><strong>Shop</strong><em>The Performance Collection</em></span></a>
+<a class="vxe__tile" href="/pages/bespoke"><img src="{{ cdn }}sticks-flatlay-opt.jpeg" alt="VX engraved alignment sticks on the green" loading="lazy" width="1200" height="1802"><span class="vxe__cap"><strong>Bespoke</strong><em>Pieces made to your brief</em></span></a>
+<a class="vxe__tile" href="/pages/vx-members-club"><img src="{{ cdn }}commission-detail-opt.jpeg" alt="VX hoodie detail" loading="lazy" width="1200" height="1500"><span class="vxe__cap"><strong>Members Club</strong><em>Private access for insiders</em></span></a>
+<a class="vxe__tile" href="/pages/behind-the-brand"><img src="{{ cdn }}matthew-opt.jpeg" alt="Co-founder on the course in a VX hoodie" loading="lazy" width="800" height="1200"><span class="vxe__cap"><strong>Our Story</strong><em>Golf's traditions, worn differently</em></span></a>
+</div>
+</section>
+<style>
+.vxe{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0}
+.vxe__head{margin-bottom:24px}
+.vxe__eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 12px}
+.vxe__h2{font-size:clamp(30px,3.6vw,48px);line-height:1.04;margin:0;font-weight:400}
+.vxe__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.vxe__tile{position:relative;display:block;overflow:hidden;border-radius:4px;color:#fff;text-decoration:none;background:#1a1a1a}
+.vxe__tile img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.vxe__tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.6))}
+.vxe__tile:hover img{transform:scale(1.04)}
+.vxe__cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;display:flex;flex-direction:column;gap:4px}
+.vxe__cap strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.vxe__cap em{font-style:normal;font-size:14px;opacity:.85}
+@media (max-width:749px){.vxe__grid{grid-template-columns:1fr 1fr;gap:8px}.vxe__cap{left:12px;right:12px;bottom:12px}.vxe__cap em{font-size:12px}}
+</style>
