@@ -55,3 +55,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 10:20: homepage Explore, Our Story tile now the founders buggy photo (Shopify file IMG_1681_2.jpg, same shot as the May 2024 camo polo post). Members gate photo positioned 35% 85% so the VX mark on the shoe shows on desktop and phone.
 - 15 Dec 10:30: Bespoke Design tile now the alignment sticks post (pulled into Shopify files from Instagram via Upload from URL: 756590114_…_n.jpg). Our Story chapter The Brand now IMG_1596_1.jpg (navy quarter zip on course) so Matthew is not pictured twice. Events card: corporate wear.
 - 15 Dec 10:40: city reel (from Matthew, 8s, compressed to 720p 1.3MB, no audio) added as a fourth card "Around town" in Our Story, Where you'll find VX.
+- House rule: never use the word pennant; say team or club wear.
