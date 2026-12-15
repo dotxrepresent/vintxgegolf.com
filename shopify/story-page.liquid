@@ -1,4 +1,4 @@
-{%- comment -%} VX Behind the Brand page, 2026 rebuild. Custom liquid section on the page.vx-story-2026 template: page header, story, principles, where you will find VX, next steps. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- comment -%} VX Behind the Brand page, 2026 rebuild. Custom liquid section on the page.vx-story-2026 template: page header, founders story, the start, the brand, the aim, where you will find VX, journal, next steps. Built by dot.x, Dec 2026. {%- endcomment -%}
 {%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@c84a6cc/' -%}
 <header class="vxp">
 <p class="vxb__eyebrow">Behind the brand</p>
@@ -7,7 +7,10 @@
 </header>
 <section class="vxb">
 <div class="vxb__story">
-<div class="vxb__img"><img src="{{ cdn }}craig-opt.jpeg.jpg" alt="Vintxge Golf co-founder in a VX hoodie" loading="lazy" width="1200" height="1800"></div>
+<div class="vxb__duo">
+<figure><img src="{{ cdn }}matthew-opt.jpeg" alt="Matthew Lynas, co-founder of Vintxge Golf" loading="lazy" width="800" height="1200"><figcaption>Matthew Lynas</figcaption></figure>
+<figure><img src="{{ cdn }}craig-opt.jpeg.jpg" alt="Craig Leith, co-founder of Vintxge Golf" loading="lazy" width="1200" height="1800"><figcaption>Craig Leith</figcaption></figure>
+</div>
 <div class="vxb__copy">
 <p class="vxb__eyebrow">Our Story</p>
 <h2 class="vxb__h2">Golf's traditions, worn differently.</h2>
@@ -17,10 +20,11 @@
 </div>
 </div>
 </section>
-<section class="vxq">
-<article><span>i.</span><h3>Tradition</h3><p>We respect the customs of the game and design within them, never against them.</p></article>
-<article><span>ii.</span><h3>Performance</h3><p>Every piece is cut for the swing, tested on the course before it reaches you.</p></article>
-<article><span>iii.</span><h3>Pride</h3><p>Small runs, considered detail and a standard we set for ourselves.</p></article>
+{%- assign f = '/cdn/shop/files/' -%}
+<section class="vxt">
+<article class="vxt__row"><div class="vxt__img"><img src="{{ f }}DSC1368_1.jpg?width=1200" alt="Golfer in a black VX gilet and headband" loading="lazy"></div><div class="vxt__copy"><span>i.</span><h2 class="vxb__h2">The Start</h2><p>Vintxge Golf began at the start of 2022, with a plan to bring a streetwear sensibility to golf clothing. It grew from a simple observation: the game was entering a new era, reaching a far broader audience.</p></div></article>
+<article class="vxt__row vxt__row--flip"><div class="vxt__img"><img src="{{ f }}1EB863A4-4183-4D48-9C7C-DDB74E6821BC.jpg?width=1200" alt="Golfer in an olive VX hoodie" loading="lazy"></div><div class="vxt__copy"><span>ii.</span><h2 class="vxb__h2">The Brand</h2><p>We value the traditions of golf as deeply as the modern style shaping today's game. Our aim is a balance that sits naturally on the course and off it.</p><p>That is why there is an x in Vintxge: our own twist on tradition.</p></div></article>
+<article class="vxt__row"><div class="vxt__img"><img src="{{ f }}IMG_2712.jpg?width=1200" alt="Tartan VX hoodie detail" loading="lazy"></div><div class="vxt__copy"><span>iii.</span><h2 class="vxb__h2">The Aim</h2><p>As a small, self funded brand, we hold ourselves to the highest standard in everything we do. Our guiding principle is simple: take pride in every piece we make.</p><p>We look forward to taking you with us on the journey.</p></div></article>
 </section>
 <section class="vxm">
 <div class="vxm__head"><p class="vxb__eyebrow">On the course and beyond</p><h2 class="vxb__h2">Where you'll find VX</h2></div>
@@ -32,30 +36,52 @@
 </div>
 </section>
 
+{%- assign post = articles['the-vintxge-blog/an-owners-insight-the-vintxge-journey-so-far'] -%}
+{%- if post -%}
+<section class="vxj">
+<p class="vxb__eyebrow">From the journal</p>
+<a class="vxj__card" href="{{ post.url }}">
+<div class="vxj__img">{%- if post.image -%}<img src="{{ post.image | image_url: width: 1400 }}" alt="{{ post.title | escape }}" loading="lazy">{%- else -%}<img src="/cdn/shop/files/IMG_0432_1.jpg?width=1400" alt="Vintxge Golf co-founder with a VX bag" loading="lazy">{%- endif -%}</div>
+<div class="vxj__copy"><h2 class="vxb__h2">{{ post.title }}</h2><p class="vxj__meta">{{ post.published_at | date: '%-d %B %Y' }} · Matthew Lynas, co-founder</p><p>{{ post.excerpt_or_content | strip_html | truncatewords: 42 }}</p><em>Read the full story</em></div>
+</a>
+</section>
+{%- endif -%}
 <section class="vxn">
 <a href="/pages/bespoke"><span class="vxb__eyebrow">Bespoke</span><strong>Commission a piece made to your brief</strong><em>Start a brief</em></a>
 <a href="/pages/vx-members-club"><span class="vxb__eyebrow">Members Club</span><strong>Private access for ambassadors and partners</strong><em>Enter the club</em></a>
 </section>
 <style>
-.vxp,.vxb,.vxq,.vxm,.vxn{width:100%;box-sizing:border-box}
+.vxp,.vxb,.vxt,.vxm,.vxj,.vxn{width:100%;box-sizing:border-box}
+.vxb__duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.vxb__duo figure{margin:0}
+.vxb__duo figure:nth-child(2){margin-top:56px}
+.vxb__duo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.vxb__duo figcaption{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.6;padding-top:10px}
+.vxt{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0;display:flex;flex-direction:column;gap:clamp(40px,6vw,80px)}
+.vxt__row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.vxt__row--flip .vxt__img{order:2}
+.vxt__img img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.vxt__copy span{font-size:13px;letter-spacing:.14em;color:#2f5d7c;font-style:italic;display:block;margin-bottom:10px}
+.vxt__copy p{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.85;max-width:46ch;margin:0 0 16px}
+.vxj{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0}
+.vxj__card{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;color:inherit;text-decoration:none;background:#f3f4f2;border-radius:14px;overflow:hidden}
+.vxj__img img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.vxj__copy{padding:clamp(24px,4vw,48px) clamp(24px,4vw,48px) clamp(24px,4vw,48px) 0}
+.vxj__meta{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.vxj__copy p{font-size:15px;line-height:1.7;opacity:.85;margin:0 0 18px}
+.vxj__copy em{font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:4px}
+.vxj__card:hover{background:#e6eef4}
+@media (max-width:749px){.vxt__row,.vxj__card{grid-template-columns:1fr}.vxt__row--flip .vxt__img{order:0}.vxj__copy{padding:0 24px 28px}.vxb__duo figure:nth-child(2){margin-top:32px}}
 .vxp{max-width:1280px;margin:0 auto;padding:clamp(56px,8vw,112px) max(20px,4vw) 0;text-align:center}
 .vxp__h1{font-size:clamp(48px,7vw,104px);line-height:.95;margin:0 0 18px;font-weight:400}
 .vxp__lede{font-size:clamp(15px,1.3vw,18px);opacity:.75;margin:0 auto;max-width:44ch}
-.vxq{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.vxq article{border-top:1px solid rgba(0,0,0,.14);padding-top:22px}
-.vxq span{font-size:13px;letter-spacing:.14em;color:#2f5d7c;font-style:italic}
-.vxq h3{font-size:clamp(24px,2.4vw,32px);font-weight:400;margin:10px 0 10px;font-family:var(--font-heading--family,'EB Garamond',serif)}
-.vxq p{margin:0;font-size:15px;line-height:1.65;opacity:.8;max-width:36ch}
 .vxn{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) clamp(56px,8vw,104px);display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .vxn a{display:flex;flex-direction:column;gap:12px;padding:clamp(28px,4vw,48px);border-radius:14px;background:#f3f4f2;color:inherit;text-decoration:none;transition:background .3s}
 .vxn a:hover{background:#e6eef4}
 .vxn strong{font-size:clamp(22px,2.4vw,32px);font-weight:400;line-height:1.15;font-family:var(--font-heading--family,'EB Garamond',serif)}
 .vxn em{font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:4px;margin-top:8px}
-@media (max-width:749px){.vxq,.vxn{grid-template-columns:1fr}}
-.vxb,.vxm{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) max(20px,4vw) 0}
+@media (max-width:749px){.vxb,.vxm{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) max(20px,4vw) 0}
 .vxb__story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
-.vxb__img{overflow:hidden;border-radius:4px}
-.vxb__img img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .vxb__eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
 .vxb__h2{font-size:clamp(32px,4.2vw,56px);line-height:1.02;margin:0 0 22px;font-weight:400;text-wrap:balance}
 .vxb__copy p{font-size:clamp(15px,1.2vw,17px);line-height:1.7;max-width:46ch;opacity:.85;margin:0 0 16px}
