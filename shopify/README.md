@@ -45,3 +45,5 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - Waiting on Matthew: polo and headwear photos for Bespoke grid, one replacement for an explore tile, Edinburgh reel, TikTok, VKiss highlights.
 
 - 15 Dec 09:05: theme settings Typography, Heading and Accent fonts set to Inter (Matthew prefers Inter to EB Garamond). Body and subheading already Inter. Global CSS follows the theme heading variable.
+
+- 15 Dec 09:20: Our Story "Where you'll find VX" back to three cards with the night video (After dark); pro shop caption made neutral ("Stocked in selected golf club pro shops across the United Kingdom."). Live.
