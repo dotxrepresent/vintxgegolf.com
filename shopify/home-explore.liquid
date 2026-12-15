@@ -3,10 +3,10 @@
 <section class="vxe">
 <div class="vxe__head"><p class="vxe__eyebrow">Explore</p><h2 class="vxe__h2">Discover Vintxge Golf</h2></div>
 <div class="vxe__grid">
-<a class="vxe__tile" href="/collections/all"><img src="{{ cdn }}hoodie-isle-blue-opt.jpeg" alt="Golfer in the VX Performance Hoodie" loading="lazy" width="1200" height="1800"><span class="vxe__cap"><strong>Shop</strong><em>The Performance Collection</em></span></a>
+<a class="vxe__tile" href="/collections/all" style="--z:1.08;--zo:50% 35%"><img src="{{ cdn }}hoodie-isle-blue-opt.jpeg" alt="Golfer in the VX Performance Hoodie" loading="lazy" width="1200" height="1800"><span class="vxe__cap"><strong>Shop</strong><em>The Performance Collection</em></span></a>
 <a class="vxe__tile" href="/pages/bespoke"><img src="/cdn/shop/files/756590114_18074980307695465_5329060205321727626_n.jpg?width=960&height=1350&crop=right" alt="VX alignment sticks in a golf bag beside a navy VX towel" loading="lazy" width="960" height="1350"><span class="vxe__cap"><strong>Bespoke Design</strong><em>Commission your own design</em></span></a>
 <a class="vxe__tile" href="/pages/vx-members-club"><img src="/cdn/shop/files/470192241_18003528161695465_3747066640744156726_n.jpg?width=1296&height=1440&crop=right" alt="Golfer in a navy VX gilet lining up a putt" loading="lazy" width="1296" height="1440"><span class="vxe__cap"><strong>Members Club</strong><em>Private access for insiders</em></span></a>
-<a class="vxe__tile" href="/pages/behind-the-brand"><img src="https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@5ee9449/insta-navy-qz-opt.jpeg" alt="Golfer in a navy VX quarter zip and cap on the fairway" loading="lazy"><span class="vxe__cap"><strong>Our Story</strong><em>Behind the brand</em></span></a>
+<a class="vxe__tile" href="/pages/behind-the-brand" style="--z:1.25;--zo:50% 92%"><img src="https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@5ee9449/insta-navy-qz-opt.jpeg" alt="Golfer in a navy VX quarter zip and cap on the fairway" loading="lazy"><span class="vxe__cap"><strong>Our Story</strong><em>Behind the brand</em></span></a>
 </div>
 </section>
 <style>
@@ -16,9 +16,9 @@
 .vxe__h2{font-size:clamp(30px,3.6vw,48px);line-height:1.04;margin:0;font-weight:400}
 .vxe__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .vxe__tile{position:relative;display:block;overflow:hidden;border-radius:4px;color:#fff;text-decoration:none;background:#1a1a1a}
-.vxe__tile img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.vxe__tile img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;transform:scale(var(--z,1));transform-origin:var(--zo,50% 50%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .vxe__tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.6))}
-.vxe__tile:hover img{transform:scale(1.04)}
+.vxe__tile:hover img{transform:scale(calc(var(--z,1) * 1.04))}
 .vxe__cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;display:flex;flex-direction:column;gap:4px}
 .vxe__cap strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
 .vxe__cap em{font-style:normal;font-size:14px;opacity:.85}

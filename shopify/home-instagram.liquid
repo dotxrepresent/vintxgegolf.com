@@ -1,13 +1,18 @@
-{%- comment -%} VX Instagram strip. Custom liquid section, foot of the homepage. Swap tiles by changing the file names. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- comment -%} VX Instagram strip. Custom liquid section, foot of the homepage. A slow sliding row of favourite posts: four in view on desktop, two on phones, swipeable, pauses on hover. Add a tile by copying one line; --z zooms a photo in its square. Built by dot.x, Dec 2026. {%- endcomment -%}
 {%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@5ee9449/' -%}
+{%- assign f = '/cdn/shop/files/' -%}
 <section class="vxi">
 <div class="vxi__head"><div><p class="vxi__eyebrow">Follow the journey</p><h2 class="vxi__h2">@vintxgegolf</h2></div><a class="vxi__link" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener">Follow on Instagram</a></div>
-<a class="vxi__grid" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener" aria-label="Vintxge Golf on Instagram">
-<img src="{{ cdn }}qz-IMG_3809-opt.jpeg" alt="Pink stripe VX quarter zip with a watch at the wrist" loading="lazy">
-<img src="{{ cdn }}brand-model-opt.jpeg" alt="Golfer in a navy VX quarter zip" loading="lazy">
-<img src="/cdn/shop/files/IMG_1681_2.jpg?width=1200" alt="Matthew Lynas and Craig Leith in VX camo polos beside a golf buggy" loading="lazy">
-<img src="{{ cdn }}sticks-flatlay-opt.jpeg" alt="VX alignment sticks with a burnt in engraving" loading="lazy">
-</a>
+<div class="vxi__row" data-vxi>
+<a class="vxi__tile" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener"><img src="{{ cdn }}qz-IMG_3809-opt.jpeg" alt="Pink stripe VX quarter zip with a watch at the wrist" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener"><img src="{{ cdn }}brand-model-opt.jpeg" alt="Golfer in a navy VX quarter zip" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener" style="--z:1.35;--zo:50% 55%"><img src="{{ f }}IMG_1681_2.jpg?width=1200" alt="Matthew Lynas and Craig Leith in VX camo polos beside a golf buggy" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/vintxgegolf/" target="_blank" rel="noopener"><img src="{{ cdn }}sticks-flatlay-opt.jpeg" alt="VX alignment sticks with a burnt in engraving" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/p/DRNMvxrjTHc/" target="_blank" rel="noopener"><img src="{{ f }}584345842_18043512002695465_6437538478987589608_n.jpg?width=1200&height=1706&crop=right" alt="Golfer in the Isle Blue VX hoodie under a stone archway" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/p/C76tZraN9at/" target="_blank" rel="noopener"><img src="{{ f }}470198505_18003526436695465_4683942279947735833_n.jpg?width=1843&height=2048&crop=right" alt="Golfer in a navy VX gilet with his carry bag on a city street" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/p/C74sjyXNI2N/" target="_blank" rel="noopener"><img src="{{ f }}470144537_18003526310695465_6320835468174702793_n.jpg?width=1843&height=2048&crop=right" alt="Golfer in a charcoal VX quarter zip leaning on his bag" loading="lazy"></a>
+<a class="vxi__tile" href="https://www.instagram.com/p/CwS6hK4qn5n/" target="_blank" rel="noopener"><img src="{{ f }}627521069_18310808098282209_1948322617655526661_n.jpg?width=1200" alt="Golfer putting at dusk beside the flag" loading="lazy"></a>
+</div>
 </section>
 <style>
 .vxi{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) clamp(56px,8vw,96px)}
@@ -16,8 +21,23 @@
 .vxi__h2{font-size:clamp(30px,3.6vw,48px);line-height:1.04;margin:0;font-weight:400}
 .vxi__link{color:inherit;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
 .vxi__link:hover{color:#2f5d7c}
-.vxi__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.vxi__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;transition:opacity .3s}
-.vxi__grid:hover img{opacity:.85}
-@media (max-width:749px){.vxi__grid{grid-template-columns:1fr 1fr}}
+.vxi__row{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px) / 4);gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.vxi__row::-webkit-scrollbar{display:none}
+.vxi__tile{display:block;overflow:hidden;border-radius:4px;scroll-snap-align:start;aspect-ratio:1;background:#1a1a1a}
+.vxi__tile img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1));transform-origin:var(--zo,50% 50%);transition:opacity .3s}
+.vxi__tile:hover img{opacity:.85}
+@media (max-width:749px){.vxi__row{grid-auto-columns:calc((100% - 8px) / 2)}}
 </style>
+<script>
+(function(){
+  var r=document.querySelector('[data-vxi]'); if(!r||r.dataset.on)return; r.dataset.on=1;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var hold=false, t;
+  function step(){ if(hold||document.hidden)return; var tile=r.firstElementChild; if(!tile)return; var w=tile.getBoundingClientRect().width+8;
+    if(r.scrollLeft+r.clientWidth>=r.scrollWidth-4){r.scrollTo({left:0})}else{r.scrollBy({left:w})} }
+  function go(){clearInterval(t);t=setInterval(step,3800)}
+  ['mouseenter','touchstart','focusin'].forEach(function(e){r.addEventListener(e,function(){hold=true},{passive:true})});
+  ['mouseleave','touchend','focusout'].forEach(function(e){r.addEventListener(e,function(){hold=false;go()},{passive:true})});
+  go();
+})();
+</script>
