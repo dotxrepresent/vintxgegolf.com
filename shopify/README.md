@@ -62,3 +62,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 13:35: Events media now video and V💋 photo side by side, both always visible.
 - 15 Dec 18:15: Events second photo swapped to the first image of the V💋 night post (462304666), stamp cropped off. Hoodie Isle Blue Small stock tracking turned back on (was untracked, so Small could be bought with none in stock).
 - 15 Dec 18:20: Members gate now sits below the site header, so the menu stays usable before the code is entered (header raised above the gate, gate top set from the header height).
+- 15 Dec 18:25: Home added as the first item of the main menu for the phone side menu; hidden from the desktop bar by global CSS in footer-legal.
