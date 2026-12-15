@@ -39,12 +39,13 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 ## 15 Dec 2026 08:20, round four published (theme 183014588795)
 - Light announcement bar (#eaf1f6, text #1d2f3c). Global type system in footer-legal.liquid: EB Garamond display, Inter text, one size per role. Members page excluded.
 - No roman numerals anywhere. No photo used twice across the site. Repeated phrases removed.
-- Explore heading "Discover Vintxge Golf". Story founders aligned, pop up market removed, tour card wording neutral, VKiss video moved to Contact events (contact-events.liquid).
+- Explore heading "Discover Vintxge Golf". Story founders aligned, pop up market removed, tour card wording neutral, V💋 video moved to Contact events (contact-events.liquid).
 - Menus: Bespoke Design in main nav and footer. Footer order: Gift Cards, Bespoke Design, Check Your Size, Contact Us, Refund Policy, Privacy Policy, Legal Information. Footer "Policies and links" section hidden (duplicate links).
 - Page title Bespoke Design (handle stays /pages/bespoke). Contact intro rewritten.
-- Waiting on Matthew: polo and headwear photos for Bespoke grid, one replacement for an explore tile, Edinburgh reel, TikTok, VKiss highlights.
+- Waiting on Matthew: polo and headwear photos for Bespoke grid, one replacement for an explore tile, Edinburgh reel, TikTok, V💋 highlights.
 
 - 15 Dec 09:05: theme settings Typography, Heading and Accent fonts set to Inter (Matthew prefers Inter to EB Garamond). Body and subheading already Inter. Global CSS follows the theme heading variable.
 
 - 15 Dec 09:20: Our Story "Where you'll find VX" back to three cards with the night video (After dark); pro shop caption made neutral ("Stocked in selected golf club pro shops across the United Kingdom."). Live.
 - 15 Dec 09:40: new Events page (/pages/events, template vx-events, events-page.liquid) and Events tab in the main menu after Members Club. Events block hidden on Contact so it lives in one place. Journal tab held: the blog has one post, already featured on Our Story.
+- House rule: the night is always written V💋 (V plus the Apple kiss mark emoji), never VKiss.
