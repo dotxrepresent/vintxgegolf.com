@@ -13,6 +13,7 @@
 <form id="vxcForm" class="vxc__form" autocomplete="off"><input id="vxcCode" inputmode="numeric" aria-label="Members code" placeholder="Members code"><button type="submit">Enter</button></form>
 <p class="vxc__err" id="vxcErr" hidden>That code isn't right. Check your welcome email or get in touch.</p>
 <a class="vxc__link" href="/pages/vx-apply">Not a member? Apply for access</a>
+<a class="vxc__link vxc__back" href="/collections/all">Return to the shop</a>
 </div>
 </div>
 <section class="vxc__hero" style="background-image:url('{{ cdn }}commission-detail-opt.jpeg')">
@@ -113,7 +114,7 @@
 .vxc__end .vxc__muted{margin:0 auto 26px}
 .vxc__ctas{display:flex;gap:24px;justify-content:center;align-items:center;flex-wrap:wrap}
 .vxc__gate{display:none}
-html.vxc-locked .vxc__gate{position:fixed;inset:0;z-index:2147483000;background:linear-gradient(rgba(8,11,14,.62),rgba(8,11,14,.82)),#0a0e12 url('/cdn/shop/files/shoes_locker_V1_2.png?width=1800') 35% 85%/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:20px;color:#fff;overscroll-behavior:contain;touch-action:none}
+html.vxc-locked .vxc__gate{position:fixed;inset:var(--vxc-top,0px) 0 0 0;z-index:2147482000;background:linear-gradient(rgba(8,11,14,.62),rgba(8,11,14,.82)),#0a0e12 url('/cdn/shop/files/shoes_locker_V1_2.png?width=1800') 35% 85%/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:20px;color:#fff;overscroll-behavior:contain;touch-action:none}
 html.vxc-locked,html.vxc-locked body{overflow:hidden!important;height:100%!important}
 html.vxc-locked .vxc>:not(.vxc__gate),html.vxc-locked footer,html.vxc-locked .shopify-section-group-footer-group{visibility:hidden!important}
 .vxc__gatebox{max-width:420px;width:100%;text-align:center}
@@ -123,7 +124,9 @@ html.vxc-locked .vxc>:not(.vxc__gate),html.vxc-locked footer,html.vxc-locked .sh
 .vxc__form button{height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--blue);color:#0e1a24;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 .vxc__err{color:#f3b1a6;font-size:13px;margin:0 0 14px}
 .vxc__gatebox .vxc__link{color:#fff;opacity:.75}
+.vxc__gatebox .vxc__back{display:block;margin-top:14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+html.vxc-locked .shopify-section-group-header-group{z-index:2147483001}
 @media (max-width:749px){.vxc__perks,.vxc__product,.vxc__story{grid-template-columns:1fr}.vxc__hero{aspect-ratio:4/5;max-height:none}}
 @media (prefers-reduced-motion:reduce){.vxc__track{animation:none}}
 </style>
-<script>(function(){var h=document.documentElement,f=document.getElementById('vxcForm'),i=document.getElementById('vxcCode'),e=document.getElementById('vxcErr');if(h.classList.contains('vxc-locked'))setTimeout(function(){i.focus()},50);f.addEventListener('submit',function(ev){ev.preventDefault();if(i.value.trim()==='9898'){try{sessionStorage.setItem('vxClub','1')}catch(x){}h.classList.remove('vxc-locked');i.blur();window.scrollTo(0,0)}else{e.hidden=false}})})();</script>
+<script>(function(){var h=document.documentElement,f=document.getElementById('vxcForm'),i=document.getElementById('vxcCode'),e=document.getElementById('vxcErr');function top(){var b=0;document.querySelectorAll('.shopify-section-group-header-group').forEach(function(g){if(getComputedStyle(g).position==='static')g.style.position='relative';var r=g.getBoundingClientRect();if(r.height&&r.bottom>b)b=r.bottom});h.style.setProperty('--vxc-top',Math.max(0,Math.round(b))+'px')}if(h.classList.contains('vxc-locked')){window.scrollTo(0,0);top();window.addEventListener('resize',top);setTimeout(top,400);setTimeout(function(){i.focus()},50)}f.addEventListener('submit',function(ev){ev.preventDefault();if(i.value.trim()==='9898'){try{sessionStorage.setItem('vxClub','1')}catch(x){}h.classList.remove('vxc-locked');i.blur();window.scrollTo(0,0)}else{e.hidden=false}})})();</script>
