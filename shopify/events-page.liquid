@@ -1,0 +1,37 @@
+{%- comment -%} VX Events page. Custom liquid section on the page.vx-events template, assigned to /pages/events. Moved from the contact page, Dec 2026. Built by dot.x. {%- endcomment -%}
+{%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@c84a6cc/' -%}
+<section class="vxv">
+<div class="vxv__intro">
+<div class="vxv__copy">
+<p class="vxv__eyebrow">Events and partnerships</p>
+<h1 class="vxv__h1">Bring VX to your occasion.</h1>
+<p>From club nights to tournament days, we partner with clubs, societies and brands to create occasions worth remembering.</p>
+<p>Our VKiss night at Babylon brought the VX crowd together off the course, from a pub golf crawl to a full house on the dance floor.</p>
+<a class="vxv__btn" href="mailto:vintxgegolf@outlook.com?subject=Event%20enquiry">Enquire about an event</a>
+<p class="vxv__small">Or email vintxgegolf@outlook.com</p>
+</div>
+<figure class="vxv__media"><video src="{{ cdn }}vanity-friday.mp4" poster="{{ cdn }}vanity-poster.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>VKiss night at Babylon</figcaption></figure>
+</div>
+<div class="vxv__grid">
+<article class="vxv__card"><strong>Brand nights</strong><p>Pub golf, launches and after parties, hosted with the VX crowd.</p></article>
+<article class="vxv__card"><strong>Tournament sponsorship</strong><p>Prizes, branding and kit for club competitions or society days.</p></article>
+<article class="vxv__card"><strong>Pennant and team kit</strong><p>Matching team wear for pennant squads, university sides or corporate teams.</p></article>
+</div>
+</section>
+<style>
+.vxv{width:100%;max-width:1280px;margin:0 auto;padding:clamp(56px,8vw,104px) max(20px,4vw) clamp(56px,8vw,104px);box-sizing:border-box}
+.vxv__intro{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.vxv__h1{font-family:var(--font-heading--family);font-weight:400;font-size:clamp(34px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;margin:0 0 22px}
+.vxv__eyebrow{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;opacity:.7;margin:0 0 14px!important}
+.vxv__copy p{margin:0 0 16px;opacity:.85;max-width:46ch}
+.vxv__btn{display:inline-block;margin-top:10px;padding:16px 34px;border-radius:999px;background:#111;color:#fff;text-decoration:none}
+.vxv__btn:hover{background:#2f5d7c}
+.vxv__small{font-size:13px!important;opacity:.6!important;margin-top:14px!important}
+.vxv__media{margin:0}
+.vxv__media video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#111}
+.vxv__media figcaption{font-family:Inter,sans-serif;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;opacity:.6;padding-top:12px}
+.vxv__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(40px,6vw,72px)}
+.vxv__card{border-top:1px solid rgba(0,0,0,.14);padding-top:20px}
+.vxv__card p{margin:10px 0 0;font-size:15px;line-height:1.6;opacity:.8}
+@media (max-width:749px){.vxv__intro,.vxv__grid{grid-template-columns:1fr}}
+</style>
