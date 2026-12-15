@@ -56,3 +56,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 10:30: Bespoke Design tile now the alignment sticks post (pulled into Shopify files from Instagram via Upload from URL: 756590114_…_n.jpg). Our Story chapter The Brand now the Instagram edit of the Ladies Navy Windsor Quarter Zip (470186273_…_n.jpg, pulled via Upload from URL), cropped right 10% by Shopify CDN to drop the VX stamp so Matthew is not pictured twice. Events card: corporate wear.
 - 15 Dec 10:40: city reel (from Matthew, 8s, compressed to 720p 1.3MB, no audio) added as a fourth card "Around town" in Our Story, Where you'll find VX.
 - House rule: never use the word pennant; say team or club wear.
+- 15 Dec 10:55: Bespoke hero on desktop now a full portrait panel on the right (model and garment in view) with a soft fade into #121815; phone unchanged.
