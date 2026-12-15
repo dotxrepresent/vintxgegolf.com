@@ -28,8 +28,8 @@
 .vxv__btn:hover{background:#2f5d7c}
 .vxv__small{font-size:13px!important;opacity:.6!important;margin-top:14px!important}
 .vxv__media{margin:0}
-.vxv__slides{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.vxv__slides::-webkit-scrollbar{display:none}
-.vxv__slides>*{flex:0 0 86%;scroll-snap-align:start;display:block;width:86%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#111}
+.vxv__slides{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vxv__slides>*{display:block;width:100%;min-width:0;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#111}
 .vxv__media figcaption{font-family:Inter,sans-serif;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;opacity:.6;padding-top:12px}
 .vxv__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(40px,6vw,72px)}
 .vxv__card{border-top:1px solid rgba(0,0,0,.14);padding-top:20px}
