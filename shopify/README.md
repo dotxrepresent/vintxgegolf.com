@@ -43,3 +43,5 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - Menus: Bespoke Design in main nav and footer. Footer order: Gift Cards, Bespoke Design, Check Your Size, Contact Us, Refund Policy, Privacy Policy, Legal Information. Footer "Policies and links" section hidden (duplicate links).
 - Page title Bespoke Design (handle stays /pages/bespoke). Contact intro rewritten.
 - Waiting on Matthew: polo and headwear photos for Bespoke grid, one replacement for an explore tile, Edinburgh reel, TikTok, VKiss highlights.
+
+- 15 Dec 09:05: theme settings Typography, Heading and Accent fonts set to Inter (Matthew prefers Inter to EB Garamond). Body and subheading already Inter. Global CSS follows the theme heading variable.
