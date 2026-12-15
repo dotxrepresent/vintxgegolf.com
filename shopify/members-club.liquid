@@ -1,0 +1,116 @@
+{%- comment -%} VX Members Club page, 2026 rebuild. Custom liquid section on the page.vx-club-2026 template. Soft code gate (same members code as the welcome emails), members ticker, benefits, club collection with live sizes, behind the brand, apply link. Built by dot.x, Dec 2026. {%- endcomment -%}
+{%- assign cdn = 'https://cdn.jsdelivr.net/gh/dotxrepresent/vintxgegolf.com@c84a6cc/' -%}
+{%- assign club = all_products['vx-performance-hoodie-vx-club'] -%}
+{%- assign pub = all_products['performance-hoodie'] -%}
+{%- assign pick = club.selected_or_first_available_variant -%}
+<div class="vxc">
+<div class="vxc__gate" id="vxcGate" hidden>
+<div class="vxc__gatebox">
+<p class="vxc__eyebrow">Private access</p>
+<h2 class="vxc__h2">VX Members Club</h2>
+<p class="vxc__muted">Enter the members code from your welcome email.</p>
+<form id="vxcForm" class="vxc__form" autocomplete="off"><input id="vxcCode" inputmode="numeric" aria-label="Members code" placeholder="Members code"><button type="submit">Enter</button></form>
+<p class="vxc__err" id="vxcErr" hidden>That code isn't right. Check your welcome email or get in touch.</p>
+<a class="vxc__link" href="/pages/vx-apply">Not a member? Apply for access</a>
+</div>
+</div>
+<section class="vxc__hero" style="background-image:url('{{ cdn }}commission-detail-opt.jpeg')">
+<div class="vxc__heroin">
+<p class="vxc__eyebrow">Members only</p>
+<h1 class="vxc__h1">VX Members Club</h1>
+<p class="vxc__lede">For VX ambassadors, professional golfers and golf club representatives.</p>
+</div>
+</section>
+<div class="vxc__ticker" aria-hidden="true"><div class="vxc__track">{%- for i in (1..2) -%}<span>Members rates</span><span>VX Club members only</span><span>Private allocation</span><span>Members rates</span><span>VX Club members only</span><span>Private allocation</span>{%- endfor -%}</div></div>
+<section class="vxc__wrap vxc__intro">
+<p class="vxc__eyebrow">Welcome inside</p>
+<h2 class="vxc__h2">A private circle for those inside the game.</h2>
+<p class="vxc__muted">The club lets us share new releases early, reward trusted relationships and build lasting partnerships across golf. Your benefits are below.</p>
+</section>
+<section class="vxc__wrap vxc__perks">
+<article><span>01</span><h3>Members pricing</h3><p>Preferred rates on every release, aligned with our internal pricing.</p></article>
+<article><span>02</span><h3>20% off to share</h3><p>A personal discount code to pass on to your audience, club or team.</p></article>
+<article><span>03</span><h3>Private access</h3><p>First looks at new collections, private products and limited allocation spots.</p></article>
+</section>
+{%- if club -%}
+<section class="vxc__wrap vxc__product">
+<a class="vxc__pimg" href="{{ club.url }}"><img src="{{ pub.featured_image | default: club.featured_image | image_url: width: 1400 }}" alt="VX Performance Hoodie in Isle Blue" loading="lazy" width="1400" height="1750"></a>
+<div class="vxc__pcopy">
+<p class="vxc__eyebrow">Club collection</p>
+<h2 class="vxc__h2">VX Performance Hoodie</h2>
+<p class="vxc__muted">Isle Blue. Four way stretch, raglan sleeves, a soft matte finish.</p>
+<p class="vxc__price"><strong>{{ pick.price | money_without_trailing_zeros }}</strong> <span>Members price</span>{%- if pub -%} <s>{{ pub.price | money }}</s>{%- endif -%}</p>
+<p class="vxc__label">Sizes in stock</p>
+<ul class="vxc__sizes">{%- for v in club.variants -%}{%- assign s = v.option2 | default: v.title | replace: 'Isle Blue / ', '' | replace: 'X-Large', 'XL' | replace: 'Large', 'L' | replace: 'Medium', 'M' | replace: 'Small', 'S' -%}{%- if v.available -%}<li><a href="{{ club.url }}?variant={{ v.id }}">{{ s }}</a></li>{%- else -%}<li class="is-out"><span>{{ s }}</span></li>{%- endif -%}{%- endfor -%}</ul>
+<a class="vxc__btn" href="{{ club.url }}?variant={{ pick.id }}">Shop members price</a>
+</div>
+</section>
+{%- endif -%}
+<section class="vxc__wrap vxc__story">
+<div><p class="vxc__eyebrow">Behind the brand</p><h2 class="vxc__h2">Golf's traditions, worn differently.</h2></div>
+<div class="vxc__cols">
+<p>Vintxge Golf began in 2022 with a simple idea. Golf is entering a new era, drawing in a broader, more considered audience.</p>
+<p>The x in Vintxge is our own twist on tradition. As a self funded brand we hold ourselves to the highest standard, taking real pride in every piece we make.</p>
+</div>
+</section>
+<section class="vxc__wrap vxc__end">
+<h2 class="vxc__h2">Questions about your membership?</h2>
+<p class="vxc__muted">Email vintxgegolf@outlook.com and we'll reply personally.</p>
+<div class="vxc__ctas"><a class="vxc__btn" href="/pages/contact">Get in touch</a><a class="vxc__link" href="/pages/vx-apply">Know someone who should join?</a></div>
+</section>
+</div>
+<style>
+.vxc{--blue:#9fc7e3;--deep:#2f5d7c}
+.vxc__wrap{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,96px) max(20px,4vw) 0}
+.vxc__eyebrow,.vxc__label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.vxc__h1{font-size:clamp(48px,7vw,104px);line-height:.95;margin:0 0 18px;font-weight:400;color:#fff}
+.vxc__h2{font-size:clamp(30px,3.8vw,52px);line-height:1.04;margin:0 0 18px;font-weight:400;text-wrap:balance}
+.vxc__muted{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.8;max-width:52ch;margin:0 0 16px}
+.vxc__hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;background-size:cover;background-position:center}
+.vxc__hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.72))}
+.vxc__heroin{position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 max(20px,4vw) clamp(40px,6vw,80px);color:#fff}
+.vxc__heroin .vxc__eyebrow{color:#fff;opacity:.75}
+.vxc__lede{color:#fff;opacity:.85;font-size:clamp(15px,1.3vw,18px);max-width:40ch;margin:0}
+.vxc__ticker{overflow:hidden;background:#111;color:#fff;padding:14px 0}
+.vxc__track{display:flex;width:max-content;animation:vxcMarq 38s linear infinite}
+.vxc__track span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:0 28px;position:relative}
+.vxc__track span:after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--blue);transform:translateY(-50%)}
+@keyframes vxcMarq{to{transform:translateX(-50%)}}
+.vxc__intro{text-align:center}.vxc__intro .vxc__muted{margin:0 auto}
+.vxc__perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vxc__perks article{background:#f3f4f2;border-radius:14px;padding:30px 26px}
+.vxc__perks span{font-size:12px;letter-spacing:.18em;color:var(--deep)}
+.vxc__perks h3{font-size:24px;font-weight:400;margin:14px 0 10px;font-family:var(--font-heading--family,'EB Garamond',serif)}
+.vxc__perks p{margin:0;font-size:15px;line-height:1.6;opacity:.8}
+.vxc__product{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.vxc__pimg{display:block;overflow:hidden;border-radius:4px}
+.vxc__pimg img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.vxc__price{display:flex;align-items:baseline;gap:10px;margin:0 0 26px;font-size:15px}
+.vxc__price strong{font-size:26px;font-weight:500}
+.vxc__price span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
+.vxc__price s{opacity:.45}
+.vxc__sizes{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 30px}
+.vxc__sizes a,.vxc__sizes span{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:44px;padding:0 14px;border:1px solid currentColor;border-radius:999px;font-size:13px;text-decoration:none;color:inherit}
+.vxc__sizes a:hover{background:var(--blue);border-color:var(--blue);color:#0e1a24}
+.vxc__sizes .is-out span{opacity:.3;text-decoration:line-through}
+.vxc__btn{display:inline-block;padding:16px 34px;border-radius:999px;background:#111;color:#fff;text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:0;cursor:pointer}
+.vxc__btn:hover{background:var(--deep)}
+.vxc__link{color:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-underline-offset:5px}
+.vxc__story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
+.vxc__cols p{font-size:clamp(15px,1.2vw,17px);line-height:1.7;opacity:.85;margin:0 0 16px}
+.vxc__end{text-align:center;padding-bottom:clamp(56px,8vw,112px)}
+.vxc__end .vxc__muted{margin:0 auto 26px}
+.vxc__ctas{display:flex;gap:24px;justify-content:center;align-items:center;flex-wrap:wrap}
+.vxc__gate{position:fixed;inset:0;z-index:999;background:rgba(10,14,18,.92);display:flex;align-items:center;justify-content:center;padding:20px;color:#fff}
+.vxc__gate[hidden]{display:none}
+.vxc__gatebox{max-width:420px;width:100%;text-align:center}
+.vxc__gatebox .vxc__h2{color:#fff}
+.vxc__form{display:flex;gap:8px;margin:20px 0 14px}
+.vxc__form input{flex:1;height:52px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:0 22px;font-size:16px;letter-spacing:.2em;text-align:center}
+.vxc__form button{height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--blue);color:#0e1a24;font-size:13px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.vxc__err{color:#f3b1a6;font-size:13px;margin:0 0 14px}
+.vxc__gatebox .vxc__link{color:#fff;opacity:.75}
+@media (max-width:749px){.vxc__perks,.vxc__product,.vxc__story{grid-template-columns:1fr}.vxc__hero{min-height:70vh}}
+@media (prefers-reduced-motion:reduce){.vxc__track{animation:none}}
+</style>
+<script>(function(){var g=document.getElementById('vxcGate'),f=document.getElementById('vxcForm'),i=document.getElementById('vxcCode'),e=document.getElementById('vxcErr'),ok=false;try{ok=sessionStorage.getItem('vxClub')==='1'}catch(x){}if(Shopify&&Shopify.designMode)ok=true;if(!ok){g.hidden=false;document.documentElement.style.overflow='hidden';setTimeout(function(){i.focus()},50)}f.addEventListener('submit',function(ev){ev.preventDefault();if(i.value.trim()==='9898'){try{sessionStorage.setItem('vxClub','1')}catch(x){}g.hidden=true;document.documentElement.style.overflow=''}else{e.hidden=false}})})();</script>
