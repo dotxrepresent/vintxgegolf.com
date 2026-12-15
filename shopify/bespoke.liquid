@@ -64,7 +64,7 @@
 </div>
 <style>
 .vxd{--deep:#2f5d7c}
-.vxd__wrap{max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0;box-sizing:border-box}
+.vxd__wrap{width:100%;max-width:1280px;margin:0 auto;padding:clamp(48px,7vw,88px) max(20px,4vw) 0;box-sizing:border-box}
 .vxd__eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
 .vxd__h1{font-size:clamp(44px,6.5vw,96px);line-height:.98;margin:0 0 18px;font-weight:400;color:#fff;max-width:14ch;text-wrap:balance}
 .vxd__h2{font-size:clamp(30px,3.6vw,48px);line-height:1.04;margin:0 0 18px;font-weight:400;text-wrap:balance}
@@ -94,7 +94,9 @@
 .vxd__fields .vxd__full{grid-column:1/-1}
 .vxd__fields input,.vxd__fields select,.vxd__fields textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;padding:14px 16px;border:1px solid rgba(0,0,0,.2);border-radius:10px;background:#fff;color:#111;width:100%;box-sizing:border-box}
 .vxd__fields input:focus,.vxd__fields select:focus,.vxd__fields textarea:focus{outline:2px solid var(--deep);outline-offset:1px;border-color:transparent}
+.vxd__fields ::placeholder{color:rgba(0,0,0,.38)}
+.vxd__formhead{position:sticky;top:110px;align-self:start}
 .vxd__ok{font-size:18px;line-height:1.6;padding:24px;border-radius:14px;background:#e6eef4;margin:0}
 .vxd__err{color:#a3402f;font-size:14px;margin:0 0 14px}
-@media (max-width:749px){.vxd__hero{aspect-ratio:4/5;max-height:none}.vxd__intro,.vxd__form{grid-template-columns:1fr}.vxd__steps,.vxd__grid{grid-template-columns:1fr 1fr}.vxd__fields{grid-template-columns:1fr}}
+@media (max-width:749px){.vxd__formhead{position:static}.vxd__hero{aspect-ratio:4/5;max-height:none}.vxd__intro,.vxd__form{grid-template-columns:1fr}.vxd__steps,.vxd__grid{grid-template-columns:1fr 1fr}.vxd__fields{grid-template-columns:1fr}}
 </style>
