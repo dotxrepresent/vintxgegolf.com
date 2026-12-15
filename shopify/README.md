@@ -65,3 +65,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 18:25: Home added as the first item of the main menu for the phone side menu; hidden from the desktop bar by global CSS in footer-legal.
 - 15 Dec 21:00: Our Story founders: frames level and equal; photos zoomed inside the frames so heads match (Matthew scale 1.07 from 50% 60%, image anchored bottom; Craig scale 1.28 from the top).
 - 15 Dec 21:15: Organization structured data added to the global footer section (brand, legal name CSL Retail Enterprises Limited, SC839146, founders, socials) so Google ties Vintxge Golf to CSL, not the dissolved Ltd.
+- 15 Dec 21:20: Homepage SEO (Online Store > Preferences): title 'Vintxge Golf | UK Golf Apparel'; description 'Vintxge Golf is a UK golf apparel brand founded in 2022. Considered golf wear for the course and beyond, from polos to hoodies, plus bespoke team kit.'
