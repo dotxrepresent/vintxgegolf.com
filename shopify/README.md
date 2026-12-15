@@ -35,3 +35,11 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - Hidden pages created: Bespoke, Legal information. Assign templates and make visible on publish.
 - House style: page width 1280, side gutter max(20px,4vw), section rhythm clamp(48px,7vw,88px), eyebrow 11px .22em caps, h2 clamp(30px,3.6vw,48px).
 - Published 15 Dec 01:35. Behind The Brand on vx-story-2026, Bespoke on vx-bespoke, Legal information visible. Main menu: Shop (/collections/all), Bespoke, Members Club (/pages/vx-members-club), Our Story, Contact. Footer menu adds Legal Information and Bespoke. Refund policy rewritten (refund-policy.html), Terms section 5 points to it. Instagram tiles 1 and 4 now gary-ward-tour and deeside-proshop.
+
+## 15 Dec 2026 08:20, round four published (theme 183014588795)
+- Light announcement bar (#eaf1f6, text #1d2f3c). Global type system in footer-legal.liquid: EB Garamond display, Inter text, one size per role. Members page excluded.
+- No roman numerals anywhere. No photo used twice across the site. Repeated phrases removed.
+- Explore heading "Discover Vintxge Golf". Story founders aligned, pop up market removed, tour card wording neutral, VKiss video moved to Contact events (contact-events.liquid).
+- Menus: Bespoke Design in main nav and footer. Footer order: Gift Cards, Bespoke Design, Check Your Size, Contact Us, Refund Policy, Privacy Policy, Legal Information. Footer "Policies and links" section hidden (duplicate links).
+- Page title Bespoke Design (handle stays /pages/bespoke). Contact intro rewritten.
+- Waiting on Matthew: polo and headwear photos for Bespoke grid, one replacement for an explore tile, Edinburgh reel, TikTok, VKiss highlights.
