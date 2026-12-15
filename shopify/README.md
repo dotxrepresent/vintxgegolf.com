@@ -64,3 +64,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 18:20: Members gate now sits below the site header, so the menu stays usable before the code is entered (header raised above the gate, gate top set from the header height).
 - 15 Dec 18:25: Home added as the first item of the main menu for the phone side menu; hidden from the desktop bar by global CSS in footer-legal.
 - 15 Dec 21:00: Our Story founders: frames level and equal; photos zoomed inside the frames so heads match (Matthew scale 1.07 from 50% 60%, image anchored bottom; Craig scale 1.28 from the top).
+- 15 Dec 21:15: Organization structured data added to the global footer section (brand, legal name CSL Retail Enterprises Limited, SC839146, founders, socials) so Google ties Vintxge Golf to CSL, not the dissolved Ltd.
