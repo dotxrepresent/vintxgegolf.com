@@ -20,8 +20,8 @@
 .vxe__tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.6))}
 .vxe__tile:hover img{transform:scale(1.04)}
 /* Members photo sits a little further back: the frame is filled with a soft blur of the same shot */
-.vxe__tile--wide::before{content:"";position:absolute;inset:-30px;background:var(--vxe-bg) center/cover;filter:blur(22px) brightness(.85)}
-.vxe__tile--wide img{position:relative;transform:scale(.84);transform-origin:50% 100%}
+.vxe__tile--wide::before{content:"";position:absolute;inset:-30px;background:var(--vxe-bg) center/cover;filter:blur(26px) brightness(.95)}
+.vxe__tile--wide img{position:relative;transform:scale(.84);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 22%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 22%);mask-composite:intersect}
 .vxe__tile--wide:hover img{transform:scale(.87)}
 .vxe__cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;display:flex;flex-direction:column;gap:4px}
 .vxe__cap strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
