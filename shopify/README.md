@@ -73,6 +73,5 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 16 Dec: Our Story: tighter top spacing (header top padding 32 to 64px, founders block below it 28 to 48px).
 - 16 Dec: Site rhythm (global, footer-legal): every custom section top padding 36 to 64px (bottom 40 to 72px where padded), Our Story header 28 to 56px; smooth scrolling; sections fade up gently as they scroll into view (off for reduced motion and in the theme editor).
 - 16 Dec: VX cursor (global, footer-legal): dot and ring move together with the mouse (no trailing, no blend mode, painted once per frame) for a lag free feel; dark with a fine white edge so it reads on light and dark; ring darkens on links; text cursor in form fields; laptops and desktops only.
-- 16 Dec: Homepage cover eyebrow 'Vintxge Golf · United Kingdom' now a frosted pill (white outline, soft dark glass, Isle Blue dot), slightly larger and bolder.
 - 16 Dec: House rule: the VX email address is never shown on site pages; enquiries go through the contact form. Events button now links to /pages/contact (email line removed); Members note points to the contact form.
-- 16 Dec: Homepage cover on phones: photo shown clean (4:5, model in full), copy moves onto a dark band beneath it; eyebrow plain on phones (pill on desktop only). Desktop unchanged.
+- 16 Dec: Homepage cover: original overlay layout kept on all screens; eyebrow 'Vintxge Golf · United Kingdom' given more presence (13.5px, weight 600, crisper shadow, 36px Isle Blue rule). Pill and phone stacking tried and dropped.
