@@ -81,3 +81,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 
 ## 16 Dec 2026: Christmas snow
 - footer-legal.liquid: gentle snowfall canvas on every page (soft white flakes with a faint Isle Blue halo so they read on photos and white). Fewer flakes on phones, pauses when the tab is hidden, off for reduced motion, switches itself off from 7 January 2027, hidden inside the theme editor. Delete the "VX Christmas snow" block afterwards.
+- footer-legal.liquid: frost edge under the announcement bar (fine irregular snow lip, a few small icicles, gentle twinkles). Hidden while a menu drawer is open, still animation for reduced motion, off from 7 January 2027. Delete the "VX Christmas frost" block afterwards.
