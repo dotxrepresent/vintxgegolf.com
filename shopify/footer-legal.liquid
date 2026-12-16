@@ -113,6 +113,7 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
 (function(){
   if(window.__vxsnow)return; window.__vxsnow=1;
   if(Date.now()>=Date.UTC(2027,0,7))return;
+  if(window.Shopify&&Shopify.designMode)return;
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var c=document.createElement('canvas'),x=c.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2),W=0,H=0,fl=[],last=0,run=true;
   var sp=document.createElement('canvas');sp.width=sp.height=64;var g=sp.getContext('2d'),rg=g.createRadialGradient(32,32,0,32,32,32);

@@ -80,4 +80,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 16 Dec: Homepage cover on phones: deeper lower shade plus a soft focused shade over the golf bag's VX script, so nothing peeks out under Shop the collection. Desktop unchanged.
 
 ## 16 Dec 2026: Christmas snow
-- footer-legal.liquid: gentle snowfall canvas on every page (soft white flakes with a faint Isle Blue halo so they read on photos and white). Fewer flakes on phones, pauses when the tab is hidden, off for reduced motion, switches itself off from 7 January 2027. Delete the "VX Christmas snow" block afterwards.
+- footer-legal.liquid: gentle snowfall canvas on every page (soft white flakes with a faint Isle Blue halo so they read on photos and white). Fewer flakes on phones, pauses when the tab is hidden, off for reduced motion, switches itself off from 7 January 2027, hidden inside the theme editor. Delete the "VX Christmas snow" block afterwards.
