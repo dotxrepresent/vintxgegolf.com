@@ -45,6 +45,14 @@ html,body{overflow-x:clip!important;overflow-y:visible!important}
 @media (max-width:749px){[id*=__blocks_] .section-content-wrapper{align-items:center}[id*=__blocks_] [class*=ai-footer-credit-wrapper]{justify-content:center}}
 /* Home sits in the phone menu only; the logo does the job on desktop */
 .menu-list__list-item:has(> a.menu-list__link[href="/"]){display:none!important}
+/* Site rhythm: one tighter vertical spacing for every custom section, smooth scrolling, gentle reveal on scroll. Dec 2026 */
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+html body :is(.vxe,.vxs,.vxr,.vxi,.vxb,.vxm,.vxt,.vxj,.vxn,.vxv,.vxd__wrap,.vxc__wrap){padding-top:clamp(36px,5vw,64px)}
+html body :is(.vxi,.vxn,.vxv){padding-bottom:clamp(40px,5.5vw,72px)}
+html body .vxp{padding-top:clamp(28px,4vw,56px)}
+html.vx-motion .vx-rv{opacity:0;transform:translate3d(0,18px,0);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--vx-d,0ms);will-change:opacity,transform}
+html.vx-motion .vx-rv.vx-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>
 /* VX autoscroll: reviews and Where you'll find VX rows glide slowly, pause on hover, touch or focus, respect reduced motion. */
@@ -61,6 +69,18 @@ function init(){document.querySelectorAll('.vxr__row,.vxm__row').forEach(functio
 if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init)})();
 </script>
 {%- comment -%} Business details for search engines: brand, trading company, founders. Dec 2026. {%- endcomment -%}
+<script>
+(function(){
+  if(window.__vxrv)return; window.__vxrv=1;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(window.Shopify&&Shopify.designMode)return;
+  if(!('IntersectionObserver' in window))return;
+  var sel='.vxe__head,.vxe__tile,.vxs__media,.vxs__copy,.vxr__head,.vxr__row,.vxi__head,.vxi__row,.vxb__story>*,.vxm__head,.vxm__row,.vxt__row,.vxj__card,.vxn>*,.vxv__intro,.vxv__media,.vxv__card,.vxd__wrap>*,.vxc__wrap>*,.product-grid__item';
+  var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.style.setProperty('--vx-d',Math.min(n++,4)*80+'ms');el.classList.add('vx-in');io.unobserve(el)})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  function arm(){document.documentElement.classList.add('vx-motion');document.querySelectorAll(sel).forEach(function(el){if(el.classList.contains('vx-rv'))return;var r=el.getBoundingClientRect();el.classList.add('vx-rv');if(r.top<innerHeight*.92&&r.bottom>0){el.classList.add('vx-in')}else{io.observe(el)}})}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',arm);else arm();
+})();
+</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://vintxgegolf.com/#organization","name":"Vintxge Golf","alternateName":"VX","legalName":"CSL Retail Enterprises Limited","url":"https://vintxgegolf.com","logo":"https://vintxgegolf.com/cdn/shop/files/Black_Logo_Web_version_c6c7dc0a-0529-4e1d-9917-5e7718219ad6.png?width=500","description":"Vintxge Golf is a UK golf apparel brand founded in 2022 by Matthew Lynas and Craig Leith. It trades through CSL Retail Enterprises Limited, a company registered in the United Kingdom, company number SC839146.","foundingDate":"2022","founder":[{"@type":"Person","name":"Matthew Lynas"},{"@type":"Person","name":"Craig Leith"}],"identifier":{"@type":"PropertyValue","propertyID":"Companies House company number","value":"SC839146"},"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":"GB","sameAs":["https://www.instagram.com/vintxgegolf/","https://www.tiktok.com/@vintxgegolf","https://www.facebook.com/profile.php?id=61550872304245","https://www.linkedin.com/company/vintxgegolf/"]}
 </script>
