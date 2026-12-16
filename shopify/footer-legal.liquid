@@ -56,11 +56,11 @@ html.vx-motion .vx-rv.vx-in{opacity:1;transform:none}
 /* VX cursor (laptops and desktops only): small dot with a trailing ring, inverts over light and dark. Dec 2026 */
 html.vx-cur,html.vx-cur body,html.vx-cur a,html.vx-cur button,html.vx-cur label,html.vx-cur summary,html.vx-cur [role=button],html.vx-cur select{cursor:none}
 html.vx-cur input,html.vx-cur textarea{cursor:text}
-.vx-cd,.vx-cr{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483646;border-radius:50%;mix-blend-mode:difference;opacity:0;transition:opacity .25s}
-.vx-cd{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;background:#fff}
-.vx-cr{width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(255,255,255,.7);transition:opacity .25s,border-color .25s}
+.vx-cd,.vx-cr{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483646;border-radius:50%;opacity:0;transition:opacity .2s;contain:strict}
+.vx-cd{width:6px;height:6px;margin:-3px 0 0 -3px;background:#111;box-shadow:0 0 0 1.5px rgba(255,255,255,.85)}
+.vx-cr{width:30px;height:30px;margin:-15px 0 0 -15px;border:1px solid rgba(17,17,17,.75);box-shadow:0 0 0 1px rgba(255,255,255,.55),inset 0 0 0 1px rgba(255,255,255,.35);transition:opacity .2s,border-color .2s}
 html.vx-cur-on .vx-cd,html.vx-cur-on .vx-cr{opacity:1}
-.vx-cr.is-link{border-color:#fff}
+.vx-cr.is-link{border-color:#111}
 html.vx-cur-text .vx-cd,html.vx-cur-text .vx-cr{opacity:0}
 </style>
 <script>
@@ -98,12 +98,9 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   d.className='vx-cd';r.className='vx-cr';
   function mount(){document.body.appendChild(d);document.body.appendChild(r);h.classList.add('vx-cur')}
   if(document.body)mount();else document.addEventListener('DOMContentLoaded',mount);
-  var mx=0,my=0,rx=0,ry=0,seen=false,k=window.matchMedia('(prefers-reduced-motion: reduce)').matches?1:.32;
-  function loop(){rx+=(mx-rx)*k;ry+=(my-ry)*k;
-    d.style.transform='translate3d('+mx+'px,'+my+'px,0)';
-    r.style.transform='translate3d('+rx+'px,'+ry+'px,0)';
-    requestAnimationFrame(loop)}
-  document.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;if(!seen){seen=true;rx=mx;ry=my;requestAnimationFrame(loop)}h.classList.add('vx-cur-on')},{passive:true});
+  var x=0,y=0,queued=false;
+  function paint(){queued=false;var t='translate3d('+x+'px,'+y+'px,0)';d.style.transform=t;r.style.transform=t}
+  document.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;x=e.clientX;y=e.clientY;if(!queued){queued=true;requestAnimationFrame(paint)}h.classList.add('vx-cur-on')},{passive:true});
   document.addEventListener('mouseleave',function(){h.classList.remove('vx-cur-on')});
   document.addEventListener('mouseover',function(e){var t=e.target;
     var typing=!!t.closest('input:not([type=submit]):not([type=radio]):not([type=checkbox]),textarea,[contenteditable],iframe');
