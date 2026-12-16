@@ -58,9 +58,9 @@ html.vx-cur,html.vx-cur body,html.vx-cur a,html.vx-cur button,html.vx-cur label,
 html.vx-cur input,html.vx-cur textarea{cursor:text}
 .vx-cd,.vx-cr{position:fixed;left:0;top:0;pointer-events:none;z-index:2147483646;border-radius:50%;mix-blend-mode:difference;opacity:0;transition:opacity .25s}
 .vx-cd{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;background:#fff}
-.vx-cr{width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;font:500 7px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:transparent;transition:opacity .25s,background-color .3s,border-color .3s,color .3s}
+.vx-cr{width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(255,255,255,.7);transition:opacity .25s,border-color .25s}
 html.vx-cur-on .vx-cd,html.vx-cur-on .vx-cr{opacity:1}
-.vx-cr.is-view{background:#fff;border-color:#fff;color:#000}
+.vx-cr.is-link{border-color:#fff}
 html.vx-cur-text .vx-cd,html.vx-cur-text .vx-cr{opacity:0}
 </style>
 <script>
@@ -95,29 +95,20 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   if(window.__vxcur)return; window.__vxcur=1;
   if(!window.matchMedia('(hover: hover) and (pointer: fine)').matches)return;
   var h=document.documentElement,d=document.createElement('div'),r=document.createElement('div');
-  d.className='vx-cd';r.className='vx-cr';r.textContent='View';
+  d.className='vx-cd';r.className='vx-cr';
   function mount(){document.body.appendChild(d);document.body.appendChild(r);h.classList.add('vx-cur')}
   if(document.body)mount();else document.addEventListener('DOMContentLoaded',mount);
-  var mx=-99,my=-99,rx=-99,ry=-99,cs=1,rs=1,ts=1,trs=1,run=false;
-  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function draw(){var k=still?1:.18;cs+=(ts-cs)*.25;rs+=(trs-rs)*.18;rx+=(mx-rx)*k;ry+=(my-ry)*k;
-    d.style.transform='translate3d('+mx+'px,'+my+'px,0) scale('+cs+')';
-    r.style.transform='translate3d('+rx+'px,'+ry+'px,0) scale('+rs+')';
-    if(Math.abs(mx-rx)+Math.abs(my-ry)+Math.abs(ts-cs)+Math.abs(trs-rs)>.1){requestAnimationFrame(draw)}else{run=false}}
-  function go(){if(!run){run=true;requestAnimationFrame(draw)}}
-  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;if(rx<0){rx=mx;ry=my}h.classList.add('vx-cur-on');go()},{passive:true});
+  var mx=0,my=0,rx=0,ry=0,seen=false,k=window.matchMedia('(prefers-reduced-motion: reduce)').matches?1:.32;
+  function loop(){rx+=(mx-rx)*k;ry+=(my-ry)*k;
+    d.style.transform='translate3d('+mx+'px,'+my+'px,0)';
+    r.style.transform='translate3d('+rx+'px,'+ry+'px,0)';
+    requestAnimationFrame(loop)}
+  document.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;if(!seen){seen=true;rx=mx;ry=my;requestAnimationFrame(loop)}h.classList.add('vx-cur-on')},{passive:true});
   document.addEventListener('mouseleave',function(){h.classList.remove('vx-cur-on')});
-  var view='.vxe__tile,.vxi__tile,.vxm__card,.vxj__card,.product-grid__item a img,.product-card a img';
-  var link='a,button,label,summary,select,[role=button],input[type=submit],input[type=radio]+label';
   document.addEventListener('mouseover',function(e){var t=e.target;
-    if(t.closest('input:not([type=submit]):not([type=radio]):not([type=checkbox]),textarea,[contenteditable]')){h.classList.add('vx-cur-text');return}
-    h.classList.remove('vx-cur-text');
-    if(t.closest(view)){r.classList.add('is-view');trs=2.2;ts=0}
-    else if(t.closest(link)){r.classList.remove('is-view');trs=1.55;ts=.45}
-    else{r.classList.remove('is-view');trs=1;ts=1}
-    go()},{passive:true});
-  document.addEventListener('mousedown',function(){trs*=.85;go()});
-  document.addEventListener('mouseup',function(){trs/=.85;go()});
+    var typing=!!t.closest('input:not([type=submit]):not([type=radio]):not([type=checkbox]),textarea,[contenteditable],iframe');
+    h.classList.toggle('vx-cur-text',typing);
+    r.classList.toggle('is-link',!typing&&!!t.closest('a,button,label,summary,select,[role=button]'))},{passive:true});
 })();
 </script>
 <script type="application/ld+json">

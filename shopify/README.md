@@ -72,5 +72,5 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 16 Dec: Our Story: small titles under the founders' photo names (Professional golfer; Plus handicap elite amateur). Main copy unchanged.
 - 16 Dec: Our Story: tighter top spacing (header top padding 32 to 64px, founders block below it 28 to 48px).
 - 16 Dec: Site rhythm (global, footer-legal): every custom section top padding 36 to 64px (bottom 40 to 72px where padded), Our Story header 28 to 56px; smooth scrolling; sections fade up gently as they scroll into view (off for reduced motion and in the theme editor).
-- 16 Dec: VX cursor (global, footer-legal): dot plus trailing ring like the dot.x sites, mix-blend difference so it reads on light and dark; ring grows on links, becomes a filled 'View' disc over clickable photos; normal text cursor in form fields; laptops and desktops only.
+- 16 Dec: VX cursor (global, footer-legal): dot plus a ring that follows closely, difference blend so it reads on light and dark; no scaling or View state (Matthew found it glitchy); ring brightens on links; text cursor in form fields; laptops and desktops only.
 - 16 Dec: Homepage cover eyebrow 'Vintxge Golf · United Kingdom' now a frosted pill (white outline, soft dark glass, Isle Blue dot), slightly larger and bolder.
