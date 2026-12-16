@@ -108,6 +108,31 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
     r.classList.toggle('is-link',!typing&&!!t.closest('a,button,label,summary,select,[role=button]'))},{passive:true});
 })();
 </script>
+{%- comment -%} VX Christmas snow, Dec 2026. Gentle snowfall across every page. Switches itself off from 7 January 2027; delete this block afterwards. {%- endcomment -%}
+<script>
+(function(){
+  if(window.__vxsnow)return; window.__vxsnow=1;
+  if(Date.now()>=Date.UTC(2027,0,7))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var c=document.createElement('canvas'),x=c.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2),W=0,H=0,fl=[],last=0,run=true;
+  var sp=document.createElement('canvas');sp.width=sp.height=64;var g=sp.getContext('2d'),rg=g.createRadialGradient(32,32,0,32,32,32);
+  rg.addColorStop(0,'rgba(255,255,255,1)');rg.addColorStop(.26,'rgba(255,255,255,1)');rg.addColorStop(.34,'rgba(150,178,202,.55)');rg.addColorStop(.6,'rgba(150,178,202,.14)');rg.addColorStop(1,'rgba(150,178,202,0)');
+  g.fillStyle=rg;g.fillRect(0,0,64,64);
+  c.setAttribute('aria-hidden','true');
+  c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2147483000';
+  function count(){return Math.round(Math.min(110,Math.max(34,W*H/15000)))}
+  function make(top){var z=Math.random();return{x:Math.random()*W,y:top?-10:Math.random()*H,r:.9+z*2.4,v:14+z*30,a:.35+z*.55,s:Math.random()*6.3,w:.5+Math.random()*.9,d:8+z*18}}
+  function size(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);var n=count();while(fl.length<n)fl.push(make(false));fl.length=n}
+  function tick(t){if(!run)return;var dt=last?Math.min((t-last)/1000,.05):.016;last=t;x.clearRect(0,0,W,H);
+    for(var i=0;i<fl.length;i++){var f=fl[i];f.s+=dt*f.w;f.y+=f.v*dt;var px=f.x+Math.sin(f.s)*f.d;
+      if(f.y>H+8){fl[i]=make(true);continue}
+      var q=f.r*3.2;x.globalAlpha=f.a;x.drawImage(sp,px-q,f.y-q,q*2,q*2)}
+    requestAnimationFrame(tick)}
+  document.addEventListener('visibilitychange',function(){run=!document.hidden;last=0;if(run)requestAnimationFrame(tick)});
+  function mount(){document.body.appendChild(c);size();addEventListener('resize',size,{passive:true});requestAnimationFrame(tick)}
+  if(document.body)mount();else document.addEventListener('DOMContentLoaded',mount);
+})();
+</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","@id":"https://vintxgegolf.com/#organization","name":"Vintxge Golf","alternateName":"VX","legalName":"CSL Retail Enterprises Limited","url":"https://vintxgegolf.com","logo":"https://vintxgegolf.com/cdn/shop/files/Black_Logo_Web_version_c6c7dc0a-0529-4e1d-9917-5e7718219ad6.png?width=500","description":"Vintxge Golf is a UK golf apparel brand founded in 2022 by Matthew Lynas and Craig Leith. It trades through CSL Retail Enterprises Limited, a company registered in the United Kingdom, company number SC839146.","foundingDate":"2022","founder":[{"@type":"Person","name":"Matthew Lynas"},{"@type":"Person","name":"Craig Leith"}],"identifier":{"@type":"PropertyValue","propertyID":"Companies House company number","value":"SC839146"},"address":{"@type":"PostalAddress","addressCountry":"GB"},"areaServed":"GB","sameAs":["https://www.instagram.com/vintxgegolf/","https://www.tiktok.com/@vintxgegolf","https://www.facebook.com/profile.php?id=61550872304245","https://www.linkedin.com/company/vintxgegolf/"]}
 </script>
