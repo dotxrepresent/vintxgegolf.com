@@ -75,3 +75,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 16 Dec: VX cursor (global, footer-legal): dot and ring move together with the mouse (no trailing, no blend mode, painted once per frame) for a lag free feel; dark with a fine white edge so it reads on light and dark; ring darkens on links; text cursor in form fields; laptops and desktops only.
 - 16 Dec: Homepage cover eyebrow 'Vintxge Golf · United Kingdom' now a frosted pill (white outline, soft dark glass, Isle Blue dot), slightly larger and bolder.
 - 16 Dec: House rule: the VX email address is never shown on site pages; enquiries go through the contact form. Events button now links to /pages/contact (email line removed); Members note points to the contact form.
+- 16 Dec: Homepage cover on phones: photo shown clean (4:5, model in full), copy moves onto a dark band beneath it; eyebrow plain on phones (pill on desktop only). Desktop unchanged.
