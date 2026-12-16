@@ -70,3 +70,4 @@ The live store runs on Shopify (Tinker theme). These files are the custom code p
 - 15 Dec 21:50: Homepage: Our Story tile now uses the navy quarter zip fairway shot; the founders by the buggy (IMG_1681_2) moved into the @vintxgegolf strip, slot 3. Members photo zoom out tried with a blurred fill and dropped (looked hazy).
 - 15 Dec 22:05: Homepage Explore: Shop tile zoomed 1.2 from 50% 46%, Our Story 1.12 from 50% 95% so figures match. @vintxgegolf strip is now a slow sliding row of 8 favourites (4 in view, 2 on phones, swipe, pauses on hover); buggy photo zoomed 1.35; new posts DRNMvxrjTHc, C76tZraN9at, C74sjyXNI2N, CwS6hK4qn5n (stamps cropped).
 - 16 Dec: Our Story: small titles under the founders' photo names (Professional golfer; Plus handicap elite amateur). Main copy unchanged.
+- 16 Dec: Our Story: tighter top spacing (header top padding 32 to 64px, founders block below it 28 to 48px).
